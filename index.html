@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>NextAI Studio</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="NextAI Studio finds where AI would earn its place in your company, then builds a working prototype so you can judge it before investing further. Munich.">
+<link rel="preload" href="fonts/overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><p class="concept" role="note"><span class="wrap">Concept preview. No company has been founded, and nothing here can be booked.</span></p><div class="wrap">
+  <a class="mark" href="#home">NextAI Studio</a>
+  <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#services">Services</a><a href="#workshops">Workshops</a><a href="#insights">Insights</a><a href="#about">About</a><a class="call" href="#contact">Book a call</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language"><button type="button" lang="en" title="English">EN</button><button type="button" lang="de" title="Deutsch">DE</button><button type="button" lang="fr" title="Français">FR</button><button type="button" lang="it" title="Italiano">IT</button></div>
+</div></header>
+
+<main id="main" tabindex="-1" style="outline:0">
+
+<section id="home">
+  <div class="start">
+    <div class="panel">
+      <h1><span data-claim>This shop spends 28 working days a month on five tasks.</span> <span>What does your month look like?</span></h1>
+      <p class="lead">For companies of about 20 to 200 people with nobody in charge of AI. We find the task worth improving first and show you AI doing it, before you invest further.</p>
+      <div class="acts"><a class="btn" href="#contact">Book a 30-minute call</a></div>
+    </div>
+    <div class="desk"><div class="plan" data-plan="shop" data-table="mt-says" role="img" aria-label="Month planner. The same figures are in the table below."></div>
+      <p class="key"><b data-total></b> <span data-about>The shop is invented and has 60 people.</span> <span>A month is counted as four weeks, a day as eight hours.</span> <span data-unit></span></p></div>
+  </div>
+  <div class="enter"><div class="wrap">
+    <h2>Fill in your own month</h2>
+    <form id="mt">
+      <label for="mt-name">A task in your company<input id="mt-name" name="task" maxlength="40" required autocomplete="off"></label>
+      <label for="mt-n">Times a week<input id="mt-n" name="n" type="number" min="1" max="20000" value="50" required></label>
+      <label for="mt-m">Minutes each time<input id="mt-m" name="m" type="number" min="1" max="2400" value="10" required></label>
+      <label for="mt-c">Can a colleague check the result?<select id="mt-c" name="c"><option value="1">Yes</option><option value="0">No</option></select></label>
+      <button class="btn">Add to the month</button>
+    </form>
+    <p class="small"><span>Nothing you type leaves this page.</span><span id="mt-note" class="note" role="status"></span></p>
+  </div></div>
+
+  <div class="wrap section split top0">
+    <div><h2>What the month says</h2><p class="muted" style="margin-top:22px">A rough first sort, not advice. It asks three things: does the task happen often, does it take long, and can someone check the result?</p><button type="button" class="drop" id="mt-clear">Clear the example</button></div>
+    <div><table class="says" id="mt-says"><thead><tr><th>Task</th><th>Days a month</th><th>Our first thought</th><th></th></tr></thead><tbody></tbody></table><p id="mt-empty" hidden>The planner is empty. Add a task above.</p></div>
+  </div>
+
+  <div class="ruled"><div class="wrap section duo">
+    <div><h2>Purna works out how a job really runs. Nivishaa works out what AI can do about it.</h2><p class="lead">You would speak to the two of us, from the first call to the finished example.</p><a class="link" href="#about">More about us</a></div>
+    <figure><img src="img/purna.jpg" width="400" height="397" loading="lazy" alt="Portrait of Purna"><figcaption><b>Purna</b><span>Technical business consultant</span></figcaption></figure>
+    <figure><img src="img/nivishaa.jpg" width="368" height="491" loading="lazy" alt="Portrait of Nivishaa Gandhi"><figcaption><b>Nivishaa Gandhi</b><span>AI engineer and consultant</span></figcaption></figure>
+  </div></div>
+
+  <div class="stone"><div class="wrap section">
+    <div class="split" style="margin-bottom:clamp(36px,4vw,60px)"><h2>Four stops. You can get off at any of them.</h2><p class="lead">Each of the first three steps ends with something you can use, and you decide afterwards whether to go on. You always know the cost before you start.</p></div>
+    <ol class="line">
+      <li><h3>Executive Workshop</h3><p>A half day with your leadership or a department. What AI can do in your field, and which tasks are slowing your people down.</p><p class="t">Half a day</p></li>
+      <li><h3>AI Review</h3><p>We examine the company’s problems and report where AI could help, which idea to try first and what it would cost.</p><p class="t">Two weeks</p></li>
+      <li><h3>Working Prototype</h3><p>One approved idea, built for your business and presented to you. Your team tries it before any larger sum is committed.</p><p class="t">Three to four weeks</p></li>
+      <li><h3>Monthly Care</h3><p>Once your team uses the solution every day, we keep it running, check its results and train new colleagues.</p><p class="t">Monthly</p></li>
+    </ol>
+  </div></div>
+
+  <div class="wrap section">
+    <div class="split"><h2>This is the kind of thing waiting at the third stop.</h2><p class="lead">Nothing is sent until a person approves it. Try it.</p></div>
+    <figure><div class="stage" style="margin-top:36px">
+      <div class="ui queue" aria-hidden="true"><p class="k">Open questions</p><p class="on">Wrong size, exchange possible?</p><p>Where is my order?</p><p>Can I change the address?</p><p>When will I get my refund?</p><p>Do you deliver on Saturdays?</p></div>
+      <div class="ui reply"><p class="k">Customer question</p><p>My parcel arrived with the wrong size. Can I exchange it?</p>
+        <div class="draft"><p class="k">Drafted reply</p><p>Yes, you can. Your order is within the 30-day return period, and a return label is attached. We will send you size M as soon as your parcel reaches us.</p></div>
+        <ul class="checks"><li>Order found</li><li>Return period checked</li><li>Size M in stock</li></ul>
+        <div class="row"><span class="tag" role="status">Waiting for approval</span><button type="button" class="btn" data-approve>Approve</button></div></div>
+    </div><figcaption>Illustration with invented data. No such product exists yet.</figcaption></figure>
+  </div>
+
+  <div class="accent"><div class="wrap section split top0">
+    <div><h2>What you can rely on.</h2></div>
+    <div class="terms">
+      <div><h3>Nothing is built without your approval.</h3><p class="muted">We propose a solution in full. Work on the prototype begins only once you have agreed to it.</p></div>
+      <div><h3>We do not keep your data.</h3><p class="muted">Prototypes use sample or anonymised data, or run inside your own systems. Anything shared is deleted when the project ends.</p></div>
+      <div><h3>The fee is fixed in advance.</h3><p class="muted">You receive one fixed quote for each step before it begins. There is no hourly meter.</p></div>
+      <div><h3>You deal with the founders.</h3><p class="muted">They brief and manage the technical specialists and answer to you for the result.</p></div>
+    </div>
+  </div></div>
+
+  <div class="wrap section">
+    <h2 style="margin-bottom:36px">When we would tell you not to</h2>
+    <div class="nos">
+      <div><h3>The task is rare.</h3><p>Nobody would notice the improvement.</p></div>
+      <div><h3>Nobody can check the result.</h3><p>Then nobody should rely on it.</p></div>
+      <div><h3>The real problem is a decision.</h3><p>If two departments disagree about who does what, software will not settle it.</p></div>
+    </div>
+  </div>
+
+  <div class="ruled"><div class="wrap section split top0">
+    <h2>Most companies have started. Few are seeing the full benefit yet.</h2>
+    <div class="hund"><div id="hundred" role="img" aria-label="One hundred squares: 57 filled, two of them highlighted"></div>
+      <p><b>Of 100 German companies with 20 or more employees, about 57 use AI.</b> <b>About two say they exploit its potential fairly strongly.</b></p><p class="small" style="margin-top:28px">Source: <a href="https://www.bitkom.org/Presse/Presseinformation/Erstmals-nutzt-Mehrheit-Unternehmen-KI">Bitkom, September 2026</a>. Survey of 603 companies.</p></div>
+  </div></div>
+
+  <div class="ruled"><div class="wrap section">
+    <h2 class="cardhead">Short reads before you decide</h2>
+    <div class="cards">
+      <a class="card" href="#seeing-first"><img src="img/machine.jpg" width="1900" height="1050" loading="lazy" alt="Parcels on a roller conveyor passing through a packing machine: open on one side, closed and taped on the other"><div><p class="small meta"><span class="pill">Making decisions</span> <span>Essay, 3 min read</span></p><h3>The case for seeing it first</h3><p class="muted">You would not buy a packing machine from its brochure. You would send your own parcels and watch it run. Spending on AI deserves the same test.</p></div></a>
+      <a class="card" href="#worked-example"><div class="thumb"><div class="ui mini"><p class="k">Example: customer question</p><p>My parcel arrived with the wrong size. Can I exchange it?</p><span class="tag">Reply drafted, waiting for approval</span></div></div><div><p class="small meta"><span class="pill">Customer service</span> <span>Worked example, 2 min read</span></p><h3>Where a 60-person retailer might begin</h3><p class="muted">An illustrative project from first workshop to the decision to scale.</p></div></a>
+    </div>
+  </div></div>
+</section>
+
+<section id="services" data-title="Services">
+  <div class="wrap page"><h1>Clear scope. Fixed fee. A decision at the end.</h1><p class="lead">Every engagement answers one question and leaves you with something to act on, whether or not you continue with us.</p></div>
+  <div class="wrap">
+    <div class="offers" style="margin-top:0">
+      <article><h3>Executive Workshop<br><span class="muted">What could this do for us?</span></h3>
+        <div><p>For leadership teams and departments that want a shared, realistic view before they commit to anything.</p><ul><li>Examples taken from your own field</li><li>A list of the tasks that slow your team down</li><li>Online, or in person at your offices</li></ul></div>
+        <aside><span class="price">Half a day</span></aside></article>
+      <article><h3>AI Review<br><span class="muted">Where should we begin?</span></h3>
+        <div><p>For companies with many ideas, or none, and nobody in charge of AI. We meet the business, learn what it needs and look for where time, cost or customers could be won.</p><ul><li>Where AI could help, and where to start</li><li>The first idea we would try</li><li>What it would cost, proposed for your approval</li></ul></div>
+        <aside><span class="price">Two weeks</span></aside></article>
+      <article><h3>Working Prototype<br><span class="muted">Does it work here?</span></h3>
+        <div><p>For decision-makers who want to judge the thing itself. A specialist builds it, the founders check it and present it to you.</p><ul><li>One working example, made for your business</li><li>Sample or anonymised data, or your own systems</li><li>Time for your team to try it</li></ul></div>
+        <aside><span class="price">Three to four weeks</span></aside></article>
+      <article class="care"><h3>Monthly Care<br><span class="muted">Who looks after it?</span></h3>
+        <div><p>Optional, for companies that have decided to use the solution every day. We look after it with you, and you can stop at the end of any month.</p><ul><li>Results checked regularly and corrected where needed</li><li>Training for new colleagues, and advice on the next useful task</li><li>Up to three days of our work a month, during office hours</li></ul></div>
+        <aside><span class="price">Monthly</span></aside></article>
+    </div>
+    <p class="small" style="margin-top:20px">You receive a fixed quote in writing before any work begins.</p>
+  </div>
+  <div class="wrap section split top0">
+    <div><h2>If you decide to go further</h2><p class="muted" style="margin-top:24px">None of this is expected of you. It is there if the prototype proves useful.</p></div>
+    <table class="stack fees"><thead><tr><th>Continuing work</th><th>What you receive</th><th>Arrangement</th></tr></thead><tbody>
+      <tr><td>Scaling</td><td>The prototype connected to your systems, rolled out across the company and explained to the people who will use it.</td><td data-l="Arrangement">Quoted per project</td></tr>
+      <tr><td>Hiring and team building</td><td>Help finding the right people, or building a team around the solution.</td><td data-l="Arrangement">On request</td></tr>
+    </tbody></table>
+  </div>
+  <div class="stone"><div class="wrap section">
+    <h2 style="max-width:18ch;margin-bottom:48px">Where we differ from the alternatives</h2>
+    <table class="stack"><thead><tr><th>Alternative</th><th>What it does well</th><th>What we add</th></tr></thead><tbody>
+      <tr><td>Doing it in-house</td><td data-l="Does well">Knows the business</td><td data-l="We add">An outside view, and a prototype in weeks</td></tr>
+      <tr><td>Training providers</td><td data-l="Does well">Teach many people at once</td><td data-l="We add">We go on to show it working in your own business</td></tr>
+      <tr><td>Software agencies</td><td data-l="Does well">Strong at building</td><td data-l="We add">We begin by finding what is worth building</td></tr>
+      <tr><td>Large consultancies</td><td data-l="Does well">Reputation and large teams</td><td data-l="We add">A working prototype sized for a growing company</td></tr>
+    </tbody></table>
+  </div></div>
+  <div class="wrap section split"><h2>Not sure which one you need?</h2><div><p class="lead">Thirty minutes with a founder is usually the quickest way to find out.</p><div class="acts"><a class="btn" href="#contact">Book a 30-minute call</a></div></div></div>
+</section>
+
+<section id="workshops" data-title="Workshops">
+  <div class="wrap page"><h1>Half a day to reach a shared view of AI.</h1><p class="lead">We come to your company, online or in person, and show your team what AI can do in their own work. The workshop is open to small, medium and large companies.</p><div class="acts"><a class="btn" href="#contact">Enquire about a workshop</a></div></div>
+  <figure class="work"><div class="wrap"><div class="plan" data-plan="wholesaler" role="img" aria-label="Month planner of an invented wholesaler"></div><figcaption><b data-total></b> <span>What the list can look like at the end of a workshop. This wholesaler with 45 people is invented.</span></figcaption></div></figure>
+  <div class="wrap section"><div class="cio" style="margin-top:0">
+    <div><h3>Who should be in the room</h3><p>Managing directors, operating chiefs and heads of department, or a whole team that wants to work differently. No technical knowledge is needed.</p></div>
+    <div><h3>What we cover</h3><p>What AI can do today, shown with examples from your own field, and the tasks in your company that take more time than they should.</p></div>
+    <div><h3>What you take away</h3><p>A team that understands the subject, and a list of the tasks slowing it down. That list is a natural starting point for a Review.</p></div>
+  </div></div>
+  <div class="accent"><div class="wrap section split"><p class="pull">Hearing what AI can do is one thing. Seeing it in your own work is another.</p><div><p>The workshop stands on its own, or leads into an AI Review. Sessions are held in English.</p><div class="acts"><a class="link" href="#services">Compare all services</a></div></div></div></div>
+</section>
+
+<section id="insights" data-title="Insights">
+  <div class="wrap page"><h1>Insights</h1><p class="lead">Short, plain writing for people who have to sign off on the spending.</p></div>
+  <div class="ruled"><div class="wrap section">
+    <div class="cards">
+      <a class="card" href="#seeing-first"><img src="img/machine.jpg" width="1900" height="1050" loading="lazy" alt="Parcels on a roller conveyor passing through a packing machine: open on one side, closed and taped on the other"><div><p class="small meta"><span class="pill">Making decisions</span> <span>Essay, 3 min read</span></p><h3>The case for seeing it first</h3><p class="muted">Why spending on AI should follow the same steps as buying a machine: the problem, the proposal, a trial run, and only then the order.</p></div></a>
+      <a class="card" href="#worked-example"><div class="thumb"><div class="ui mini"><p class="k">Example: customer question</p><p>My parcel arrived with the wrong size. Can I exchange it?</p><span class="tag">Reply drafted, waiting for approval</span></div></div><div><p class="small meta"><span class="pill">Customer service</span> <span>Worked example, 2 min read</span></p><h3>Where a 60-person retailer might begin</h3><p class="muted">An illustrative project from first workshop to the decision to scale.</p></div></a>
+    </div>
+  </div></div>
+</section>
+
+<section id="seeing-first" data-title="The case for seeing it first">
+  <div class="wrap page"><p class="small meta"><span class="pill">Making decisions</span> <span>Essay, 3 min read</span></p><h1>The case for seeing it first</h1><p class="lead">You would not buy a machine from its brochure. Why buy software that way?</p></div>
+  <figure class="bleed"><img src="img/machine.jpg" width="1900" height="1050" loading="lazy" alt="Parcels on a roller conveyor passing through a packing machine: open on one side, closed and taped on the other"></figure>
+  <div class="wrap section"><article class="essay">
+    <p class="first">Nobody should buy a packing machine from a brochure. First someone measures the parcels and counts how many go out each day. Then the supplier makes a proposal. Then you send a few of your own parcels and watch what the machine does with them. Each stage takes more effort than the last, and each exists so that you can sign the order with more confidence.</p>
+    <p>Spending on AI often skips the middle of that sequence. A company hears a persuasive description and is then asked for a budget. What is missing is the trial run with its own parcels.</p>
+    <h2>Adoption is not the problem</h2>
+    <p>In September 2026 the German industry association Bitkom reported that 57 per cent of companies with 20 or more employees use AI, up from 36 per cent a year earlier. Of those companies, only 3 per cent said they exploit its potential fairly strongly. None said they do so fully.</p>
+    <p>Two readings are possible. One is that the tools disappoint. The other, which we find more useful, is that many companies acquired a capability before settling what it was for. The figures cannot tell us which is right in any given company. Only a look inside that company can.</p>
+    <p class="pull">The first question is not which tool to buy. It is which problem deserves one.</p>
+    <h2>Begin with the problem</h2>
+    <p>The best starting point is seldom the most impressive one. It is a task that happens often, takes longer than it should, and whose result a competent person can check. Those three conditions matter because they make the outcome visible. If a task is rare, nobody will notice an improvement. If nobody can check the result, nobody should rely on it.</p>
+    <p>The people who do the work usually know where these tasks are. Ask what slows them down and the list arrives quickly. The harder part is choosing one and leaving the rest for later.</p>
+    <h2>Make the evidence cheaper than the decision</h2>
+    <p>A prototype should cost a fraction of the investment it informs. It need not be connected to anything, and it need not touch real customer data. It has to do one thing well enough that the people who would live with it can say whether it helps.</p>
+    <figure class="stages inset"><img src="img/steps.svg" width="960" height="410" alt="The same screen in three stages: a written description, a sketch, and a working prototype"></figure>
+    <p>That changes the conversation around the table. The discussion is no longer about whether AI is promising in general. It is about whether this, on the screen in front of us, is worth paying to finish. Anyone who runs a company is well practised at the second question.</p>
+    <h2>Keep the right to stop</h2>
+    <p>Money already spent has a way of arguing for more. The remedy is to agree the stopping points before the work begins, with a fixed cost to each one and something of value to keep at each one. A review that recommends a modest first step has done its job. A prototype that persuades a company not to proceed has done its job too, and at a far lower price than finding out later.</p>
+    <h2>Five questions before you approve</h2>
+    <ol><li>Which specific task will change, and who does it today?</li><li>How will we know it has improved, and who will check?</li><li>What data does it need, where will that data sit, and when is it deleted?</li><li>What is the most we will have spent before we see it working?</li><li>Who answers for the result, by name?</li></ol>
+    <p>A proposal that answers all five is ready for a decision. One that cannot is ready for another conversation.</p>
+    <p class="small" style="font:400 .875rem/1.5 var(--sans);margin-top:3em">Figures: <a href="https://www.bitkom.org/Presse/Presseinformation/Erstmals-nutzt-Mehrheit-Unternehmen-KI">Bitkom, September 2026</a>.</p>
+    <div class="acts"><a class="btn" href="#contact">Discuss this with a founder</a><a class="link" href="#worked-example">See a worked example</a></div>
+  </article></div>
+</section>
+
+<section id="worked-example" data-title="Worked example">
+  <div class="wrap page"><p class="small meta"><span class="pill">Customer service</span> <span>Worked example, 2 min read</span> <span>Illustrative example. This company is invented.</span></p><h1>Where a 60-person retailer might begin</h1><p class="lead">The sequence and the decisions, set out as they would appear to the managing director.</p></div>
+  <div class="ruled"><div class="wrap section split top0">
+    <div><h2>Context</h2></div><div><p>An online retailer with 60 employees would like to know whether AI could help, and has nobody in charge of it. In a half-day workshop, the team learns what AI can do and lists the tasks that slow them down.</p><p class="muted">Workshop: half a day</p></div>
+    <div><h2>What happens</h2></div><div><p>A two-week review shows that order and returns questions are the best place to start. The managing director approves the proposed solution before any work on it begins.</p><p class="muted">Review: two weeks</p><p>A specialist then builds a prototype that drafts replies to sample customer questions. No real customer data is used. The founders present it, and the support team tries it.</p><p class="muted">Prototype: three to four weeks</p></div>
+    <div><h2>What the company now has</h2></div><div><p>A working example its people have tried, after about six weeks of work. If it proceeds, the assistant is connected to the shop’s systems and used every day.</p><p>If it does not, the matter ends there.</p></div>
+    <div><h2>What we would measure</h2></div><div><p>In a real project these would be recorded before the prototype and again after it, so that the decision to scale rests on a comparison.</p><ul class="plain"><li>Minutes spent on each customer question</li><li>Share of drafts sent without changes</li><li>Time until the customer has an answer</li><li>Errors found by the support team</li></ul></div>
+  </div></div>
+  <div class="wrap section" style="padding-top:0"><div class="split"><div><h2>What a prototype can look like</h2><p class="muted" style="margin-top:24px">Nothing is sent until a person approves it. Try it.</p><p class="small" style="margin-top:20px">Illustration with invented data. No such product exists yet.</p></div>
+    <div class="stage">
+      <div class="ui queue" aria-hidden="true"><p class="k">Open questions</p><p class="on">Wrong size, exchange possible?</p><p>Where is my order?</p><p>Can I change the address?</p><p>When will I get my refund?</p><p>Do you deliver on Saturdays?</p></div>
+      <div class="ui reply"><p class="k">Customer question</p><p>My parcel arrived with the wrong size. Can I exchange it?</p>
+        <div class="draft"><p class="k">Drafted reply</p><p>Yes, you can. Your order is within the 30-day return period, and a return label is attached. We will send you size M as soon as your parcel reaches us.</p></div>
+        <ul class="checks"><li>Order found</li><li>Return period checked</li><li>Size M in stock</li></ul>
+        <div class="row"><span class="tag" role="status">Waiting for approval</span><button type="button" class="btn" data-approve>Approve</button></div></div>
+    </div></div></div>
+  <div class="stone"><div class="wrap section split"><h2>What would the first step be in your company?</h2><div class="acts" style="margin:0"><a class="btn" href="#contact">Book a 30-minute call</a></div></div></div>
+</section>
+
+<section id="about" data-title="About">
+  <div class="wrap page"><h1>Two founders. One point of responsibility.</h1><p class="lead">NextAI Studio finds the right place to start and shows you, so you can decide with your own eyes. We are based in Munich, work in English and serve clients in Germany and abroad.</p></div>
+  <div class="wrap section">
+    <h2 style="max-width:20ch">Purna works out how a job really runs. Nivishaa works out what AI can do about it.</h2>
+    <div class="bios">
+      <div><div class="face pic"><img src="img/nivishaa.jpg" width="368" height="491" alt="Portrait of Nivishaa Gandhi"></div><h3>Nivishaa Gandhi</h3><p>Founder</p><p>AI engineer and consultant. At BMW Group she built an assistant that answers questions from a team’s own documents, and a BMW team took it into use. At the Technical University of Munich she worked on a prototype that judges where a drone can land safely.</p><a class="link" href="https://nivishaagandhi.github.io/">Nivishaa’s website</a></div>
+      <div><div class="face pic"><img src="img/purna.jpg" width="400" height="397" alt="Portrait of Purna"></div><h3>Purna</h3><p>Founder</p><p>Technical business consultant. At Momentum42 in Munich she set up product and workflow software for about ten enterprise clients, from the first requirements to go-live and support. Before that she worked with data and machine learning at the University of Jena and at GESIS in Cologne.</p><a class="link" href="https://chandralapurna-hue.github.io/professionalportfolio/">Purna’s website</a></div>
+    </div>
+    <p class="muted" style="margin-top:36px">Both studied at the University of Bonn: Nivishaa robotics and mobile sensing, Purna geoinformation.</p>
+  </div>
+  <div class="ruled"><div class="wrap section split top0">
+    <div><h2>Who does what</h2><p class="muted" style="margin-top:24px">Specialists in Europe and India join as freelancers when a project needs them. They work for us, not for you, and follow the same data rules. You do not need to find, brief or manage them.</p><a class="link" style="margin-top:16px" href="#careers">Work with us as a specialist</a></div>
+    <table><thead><tr><th>The founders</th><th>Technical specialists</th></tr></thead><tbody>
+      <tr><td>Learn what you need</td><td>Advise on what is technically possible</td></tr>
+      <tr><td>Propose the solution and seek your approval</td><td>Build the prototype</td></tr>
+      <tr><td>Brief the specialists and carry feedback both ways</td><td>Connect your systems when scaling</td></tr>
+      <tr><td>Check quality and present the result</td><td>Test and secure it</td></tr>
+      <tr><td>Run workshops and look after clients</td><td>Carry out technical maintenance</td></tr>
+    </tbody></table>
+  </div></div>
+  <div class="accent"><div class="wrap section split"><p class="pull">We grow when our clients grow.</p><div><p>That is why you decide after each step whether to continue, and why every step has to be worth its fee on its own.</p><div class="acts"><a class="link" href="#contact">Speak to a founder</a></div></div></div></div>
+</section>
+
+<section id="careers" data-title="Careers">
+  <div class="wrap page"><h1>Build things people can try.</h1><p class="lead">We are looking for technical specialists in Europe and India to join us as freelancers, project by project. You build the prototype. We look after the client.</p><div class="acts"><a class="btn" href="#cr-form" data-jump>Introduce yourself</a></div></div>
+  <div class="wrap section split top0">
+    <div><h2>The work</h2><p class="muted" style="margin-top:24px">Most projects begin with a prototype made for one company in three to four weeks. Some go on to daily use.</p></div>
+    <ul class="plain">
+      <li>Advise the founders on what is technically possible</li>
+      <li>Build a working prototype for one business problem</li>
+      <li>Test it and make it secure</li>
+      <li>Connect it to the client’s systems, if the client decides to scale</li>
+      <li>Maintain what has been built</li>
+    </ul>
+  </div>
+  <div class="accent"><div class="wrap section split top0">
+    <div><h2>What to expect from us</h2></div>
+    <div class="terms">
+      <div><h3>An approved idea.</h3><p class="muted">The client has agreed to the solution before you start building it.</p></div>
+      <div><h3>A proper brief.</h3><p class="muted">The founders have met the business and learned what it needs. They brief you directly.</p></div>
+      <div><h3>One line of feedback.</h3><p class="muted">Client comments reach you through the founders, who also present the finished work.</p></div>
+      <div><h3>Clear data rules.</h3><p class="muted">You work with sample or anonymised data, or inside the client’s systems. No client data is kept after a project ends.</p></div>
+    </div>
+  </div></div>
+  <div class="wrap section"><div class="cio" style="margin-top:0">
+    <div><h3>Who we hope to hear from</h3><p>Engineers who can take a business problem to a working example, test it honestly and explain its limits in plain English.</p></div>
+    <div><h3>How we engage</h3><p>Freelance, per project, working for NextAI Studio and not for the client. Our working language is English.</p></div>
+    <div><h3>Permanent roles</h3><p>There are none open today. We plan to hire our first permanent colleague, in Germany, as the company grows.</p></div>
+  </div></div>
+  <div class="stone" id="cr-form"><div class="wrap section split top0">
+    <div><h2>Introduce yourself</h2><p class="muted" style="margin-top:24px">Tell us about one thing you built and what it changed for the people using it. Please leave out anything confidential to a past client or employer.</p></div>
+    <div><form id="af">
+      <label for="cr-name">Your name<input id="cr-name" name="name" autocomplete="name" required></label>
+      <label for="cr-mail">Email<input id="cr-mail" name="email" type="email" autocomplete="email" required></label>
+      <label for="cr-place">Country you work from<input id="cr-place" name="place" autocomplete="country-name" required></label>
+      <label for="cr-link">Link to your work (optional)<input id="cr-link" name="link" type="url" placeholder="https://"></label>
+      <label class="wide" for="cr-msg">One thing you built<textarea id="cr-msg" name="message" required></textarea></label>
+      <div class="wide"><button class="btn">Send introduction</button><p id="af-note" class="note" role="status"></p></div>
+    </form></div>
+  </div></div>
+</section>
+
+<section id="contact" data-title="Contact">
+  <div class="wrap page"><h1>Thirty minutes, with a founder.</h1><p class="lead">Tell us what is slowing the company down. You do not need a brief, a budget or a technical question.</p></div>
+  <div class="ruled"><div class="wrap section split top0">
+    <div><h2>What to expect</h2><ul class="plain" style="margin-top:28px"><li>You describe the business and the problem</li><li>We say whether we think AI could help</li><li>If it could, we suggest the smallest sensible first step</li></ul><p class="small" style="margin-top:24px">Please leave out confidential information and customer data at this stage.</p></div>
+    <div><form id="cf">
+      <label for="cf-name">Your name<input id="cf-name" name="name" autocomplete="name" required></label>
+      <label for="cf-mail">Work email<input id="cf-mail" name="email" type="email" autocomplete="email" required></label>
+      <label for="cf-co">Company<input id="cf-co" name="company" autocomplete="organization" required></label>
+      <label for="cf-size">Employees<select id="cf-size" name="size"><option>Fewer than 20</option><option selected>20 to 200</option><option>More than 200</option></select></label>
+      <label class="wide" for="cf-msg">What would you like to discuss?<textarea id="cf-msg" name="message" required></textarea></label>
+      <div class="wide"><button class="btn">Request a call</button><p id="cf-note" class="note" role="status"></p></div>
+    </form></div>
+  </div></div>
+</section>
+
+<section id="legal-notice" data-title="Legal notice">
+  <div class="wrap page"><h1>Legal notice</h1><p class="lead">The company has not been founded yet, so there are no details to publish. German law requires this page once the site goes live.</p></div>
+  <div class="ruled"><div class="wrap section split top0"><h2>To be added after founding</h2><ul class="plain"><li>Registered company name and legal form</li><li>Names of the authorised representatives</li><li>Full postal address in Munich</li><li>Email address and a second means of rapid contact</li><li>Commercial register and number, if registered</li><li>VAT identification number, if issued</li></ul></div></div>
+</section>
+
+<section id="privacy" data-title="Privacy">
+  <div class="wrap page"><h1>Privacy</h1><p class="lead">This page is a draft. It needs the company’s details and a legal review before launch.</p></div>
+  <div class="ruled"><div class="wrap section split top0">
+    <h2>This website</h2><div><p>As designed, this website sets no cookies, uses no analytics and loads its fonts and images from its own server. If you change the language, your browser remembers the choice on your device.</p></div>
+    <h2>Enquiries</h2><div><p>If you contact us, we use the details you provide to answer you. How long they are kept, and which provider processes them, will be stated here.</p></div>
+    <h2>Applications</h2><div><p>If you introduce yourself through the Careers page, we use your details to consider you for projects. How long they are kept will be stated here.</p></div>
+    <h2>Client projects</h2><div><p>Prototypes use sample or anonymised data, or run inside the client’s own systems. Anything shared for a project is deleted when it ends.</p></div>
+  </div></div>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><p class="endline">See it working before you invest further.</p><a href="#contact" style="font-weight:500;color:var(--accent)">Book a 30-minute call</a></div>
+    <nav aria-label="Pages"><a href="#services">Services</a><a href="#workshops">Workshops</a><a href="#insights">Insights</a><a href="#about">About</a></nav>
+    <nav aria-label="Company"><a href="#contact">Contact</a><a href="#careers">Careers</a><a href="#legal-notice">Legal notice</a><a href="#privacy">Privacy</a></nav>
+  </div>
+  <p class="small base" style="max-width:none">NextAI Studio, Munich. The machine picture is computer-rendered. Concept preview of a planned company. The name is a working title.</p>
+</div></footer>
+
+<script src="i18n.js"></script>
+<script src="site.js"></script>
+<script src="planner.js"></script>
+</body>
+</html>
