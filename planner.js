@@ -7,7 +7,8 @@
   // [name, times a week, minutes each time, can a colleague check the result]
   const EXAMPLES = {
     shop: [['Order and returns questions', 400, 4, 1], ['Product texts', 30, 24, 1], ['Supplier invoices', 60, 8, 1], ['Supplier negotiations', 5, 60, 0], ['Shift planning', 2, 120, 1]],
-    wholesaler: [['Orders typed in from emails', 250, 6, 1], ['Quotes', 40, 20, 1], ['“Where is my delivery?”', 120, 4, 1], ['Delivery routes', 5, 60, 1], ['Price list updates', 1, 180, 1]]
+    wholesaler: [['Orders typed in from emails', 250, 6, 1], ['Quotes', 40, 20, 1], ['“Where is my delivery?”', 120, 4, 1], ['Delivery routes', 5, 60, 1], ['Price list updates', 1, 180, 1]],
+    property: [['Repair requests from tenants', 150, 6, 1], ['Letters and notices', 60, 10, 1], ['Questions about service charges', 50, 8, 1], ['Disputes with tenants', 5, 60, 0], ['Viewing appointments', 40, 6, 1]]
   };
   const COLOURS = ['#174A40', '#3F8F7A', '#9CC7B8', '#C9DDD6', '#256B5B', '#7FA99C', '#DDEBE6', '#465B55'], FIRST = '#F2BE22';
   const LIMIT = COLOURS.length, SHEETS = 6;
@@ -99,6 +100,16 @@
         document.getElementById('mt-name').value = '';
       });
       document.getElementById('mt-clear').onclick = () => { for (let i = tasks.length; i--;) if (tasks[i].sample) tasks.splice(i, 1); pristine = false; all(); document.getElementById('mt-name').focus(); };
+      // Example companies: switching one replaces the sample tasks and keeps the visitor's own
+      const picks = [...document.querySelectorAll('[data-example]')];
+      const press = () => picks.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.example === box.dataset.plan && tasks.some(d => d.sample))));
+      picks.forEach(b => b.addEventListener('click', () => {
+        const own = tasks.filter(d => !d.sample), free = COLOURS.map((_, i) => i).filter(i => !own.some(d => d.slot === i));
+        box.dataset.plan = b.dataset.example;
+        tasks.splice(0, tasks.length, ...EXAMPLES[b.dataset.example].slice(0, LIMIT - own.length).map(([name, n, m, c], i) => ({ name, n, m, c, slot: free[i], sample: true })), ...own);
+        tell(''); all(); press();
+      }));
+      document.addEventListener('month', press);
       new MutationObserver(() => tell(message)).observe(document.documentElement, { attributeFilter: ['lang'] });
     }
     new MutationObserver(all).observe(document.documentElement, { attributeFilter: ['lang'] });

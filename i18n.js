@@ -3,7 +3,7 @@ const TEXTS = {
  "de": {
   "Skip to content": "Zum Inhalt springen",
   "Concept preview. No company has been founded, and nothing here can be booked.": "Konzeptvorschau. Es wurde noch kein Unternehmen gegründet, und hier kann nichts gebucht werden.",
-  "NextAI Studio": "NextAI Studio",
+  "Protobytly AI": "Protobytly AI",
   "Menu": "Menü",
   "Services": "Leistungen",
   "Workshops": "Workshops",
@@ -173,7 +173,7 @@ const TEXTS = {
   "Errors found by the support team": "Fehler, die der Kundenservice findet",
   "What would the first step be in your company?": "Was wäre der erste Schritt in Ihrem Unternehmen?",
   "Two founders. One point of responsibility.": "Zwei Köpfe. Eine Verantwortung.",
-  "NextAI Studio finds the right place to start and shows you, so you can decide with your own eyes. We are based in Munich, work in English and serve clients in Germany and abroad.": "NextAI Studio findet den richtigen Einstieg und zeigt ihn Ihnen, damit Sie mit eigenen Augen entscheiden können. Wir sitzen in München, arbeiten auf Englisch und betreuen Kunden in Deutschland und im Ausland.",
+  "Protobytly AI finds the right place to start and shows you, so you can decide with your own eyes. We are based in Munich, work in English and serve clients in Germany and abroad.": "Protobytly AI findet den richtigen Einstieg und zeigt ihn Ihnen, damit Sie mit eigenen Augen entscheiden können. Wir sitzen in München, arbeiten auf Englisch und betreuen Kunden in Deutschland und im Ausland.",
   "The people you speak to are the people who answer for the work.": "Mit wem Sie sprechen, der steht auch für die Arbeit ein.",
   "Founder": "Gründungsmitglied",
   "To be confirmed. Name, portrait and background will appear here.": "Noch offen. Name, Porträt und Werdegang erscheinen hier.",
@@ -217,7 +217,7 @@ const TEXTS = {
   "Who we hope to hear from": "Von wem wir gern hören",
   "Engineers who can take a business problem to a working example, test it honestly and explain its limits in plain English.": "Fachleute aus der Entwicklung, die aus einem Problem ein funktionierendes Beispiel machen, es ehrlich testen und seine Grenzen in einfachem Englisch erklären können.",
   "How we engage": "Wie wir zusammenarbeiten",
-  "Freelance, per project, working for NextAI Studio and not for the client. Our working language is English.": "Freiberuflich, je Projekt, im Auftrag von NextAI Studio und nicht des Kunden. Unsere Arbeitssprache ist Englisch.",
+  "Freelance, per project, working for Protobytly AI and not for the client. Our working language is English.": "Freiberuflich, je Projekt, im Auftrag von Protobytly AI und nicht des Kunden. Unsere Arbeitssprache ist Englisch.",
   "Permanent roles": "Feste Stellen",
   "There are none open today. We plan to hire our first permanent colleague, in Germany, as the company grows.": "Derzeit keine. Wenn das Unternehmen wächst, möchten wir die erste feste Stelle in Deutschland besetzen.",
   "Tell us about one thing you built and what it changed for the people using it. Please leave out anything confidential to a past client or employer.": "Erzählen Sie uns von einer Sache, die Sie gebaut haben, und was sie für die Menschen verändert hat, die sie nutzen. Bitte lassen Sie Vertrauliches früherer Kunden oder Arbeitgeber weg.",
@@ -264,7 +264,7 @@ const TEXTS = {
   "See it working before you invest further.": "Im Einsatz sehen, dann weiter investieren.",
   "Contact": "Kontakt",
   "Careers": "Karriere",
-  "NextAI Studio, Munich. Images are computer-rendered. Concept preview of a planned company. The name is a working title.": "NextAI Studio, München. Die Bilder sind computergeneriert. Konzeptvorschau eines geplanten Unternehmens. Der Name ist ein Arbeitstitel.",
+  "Protobytly AI, Munich. Images are computer-rendered. Concept preview of a planned company. The name is a working title.": "Protobytly AI, München. Die Bilder sind computergeneriert. Konzeptvorschau eines geplanten Unternehmens. Der Name ist ein Arbeitstitel.",
   "Main": "Hauptmenü",
   "An architect’s white scale model of an arcaded building on a wooden table in window light": "Weißes Architekturmodell eines Gebäudes mit Arkaden auf einem Holztisch im Fensterlicht",
   "Stopping points": "Haltepunkte",
@@ -292,7 +292,7 @@ const TEXTS = {
  "fr": {
   "Skip to content": "Aller au contenu",
   "Concept preview. No company has been founded, and nothing here can be booked.": "Aperçu d’un concept. Aucune société n’a été créée et rien ne peut être réservé ici.",
-  "NextAI Studio": "NextAI Studio",
+  "Protobytly AI": "Protobytly AI",
   "Menu": "Menu",
   "Services": "Services",
   "Workshops": "Ateliers",
@@ -462,7 +462,7 @@ const TEXTS = {
   "Errors found by the support team": "Erreurs relevées par le service client",
   "What would the first step be in your company?": "Quelle serait la première étape dans votre entreprise ?",
   "Two founders. One point of responsibility.": "Deux fondateurs. Une seule responsabilité.",
-  "NextAI Studio finds the right place to start and shows you, so you can decide with your own eyes. We are based in Munich, work in English and serve clients in Germany and abroad.": "NextAI Studio trouve le bon point de départ et vous le montre, pour que vous puissiez décider de vos propres yeux. Nous sommes basés à Munich, travaillons en anglais et servons des clients en Allemagne et à l’étranger.",
+  "Protobytly AI finds the right place to start and shows you, so you can decide with your own eyes. We are based in Munich, work in English and serve clients in Germany and abroad.": "Protobytly AI trouve le bon point de départ et vous le montre, pour que vous puissiez décider de vos propres yeux. Nous sommes basés à Munich, travaillons en anglais et servons des clients en Allemagne et à l’étranger.",
   "The people you speak to are the people who answer for the work.": "Les personnes à qui vous parlez sont celles qui répondent du travail.",
   "Founder": "Membre fondateur",
   "To be confirmed. Name, portrait and background will appear here.": "À confirmer. Le nom, le portrait et le parcours apparaîtront ici.",
@@ -506,7 +506,7 @@ const TEXTS = {
   "Who we hope to hear from": "Les profils que nous espérons rencontrer",
   "Engineers who can take a business problem to a working example, test it honestly and explain its limits in plain English.": "Des ingénieurs capables de transformer un problème d’entreprise en exemple qui fonctionne, de le tester honnêtement et d’en expliquer les limites dans un anglais simple.",
   "How we engage": "Comment nous collaborons",
-  "Freelance, per project, working for NextAI Studio and not for the client. Our working language is English.": "En indépendant, par projet, pour NextAI Studio et non pour le client. Notre langue de travail est l’anglais.",
+  "Freelance, per project, working for Protobytly AI and not for the client. Our working language is English.": "En indépendant, par projet, pour Protobytly AI et non pour le client. Notre langue de travail est l’anglais.",
   "Permanent roles": "Postes permanents",
   "There are none open today. We plan to hire our first permanent colleague, in Germany, as the company grows.": "Aucun n’est ouvert aujourd’hui. Nous prévoyons une première embauche permanente, en Allemagne, à mesure que l’entreprise grandira.",
   "Tell us about one thing you built and what it changed for the people using it. Please leave out anything confidential to a past client or employer.": "Parlez-nous d’une chose que vous avez construite et de ce qu’elle a changé pour ses utilisateurs. Merci d’omettre tout élément confidentiel concernant un ancien client ou employeur.",
@@ -553,7 +553,7 @@ const TEXTS = {
   "See it working before you invest further.": "Voyez-le fonctionner avant d’aller plus loin.",
   "Contact": "Contact",
   "Careers": "Carrières",
-  "NextAI Studio, Munich. Images are computer-rendered. Concept preview of a planned company. The name is a working title.": "NextAI Studio, Munich. Les images sont générées par ordinateur. Aperçu du concept d’une société en projet. Le nom est provisoire.",
+  "Protobytly AI, Munich. Images are computer-rendered. Concept preview of a planned company. The name is a working title.": "Protobytly AI, Munich. Les images sont générées par ordinateur. Aperçu du concept d’une société en projet. Le nom est provisoire.",
   "Main": "Navigation principale",
   "An architect’s white scale model of an arcaded building on a wooden table in window light": "Maquette blanche d’un bâtiment à arcades sur une table en bois, éclairée par une fenêtre",
   "Stopping points": "Points d’arrêt",
@@ -581,7 +581,7 @@ const TEXTS = {
  "it": {
   "Skip to content": "Vai al contenuto",
   "Concept preview. No company has been founded, and nothing here can be booked.": "Anteprima di un progetto. Nessuna società è stata costituita e qui non si può prenotare nulla.",
-  "NextAI Studio": "NextAI Studio",
+  "Protobytly AI": "Protobytly AI",
   "Menu": "Menu",
   "Services": "Servizi",
   "Workshops": "Workshop",
@@ -751,7 +751,7 @@ const TEXTS = {
   "Errors found by the support team": "Errori trovati dall’assistenza clienti",
   "What would the first step be in your company?": "Quale sarebbe il primo passo nella vostra azienda?",
   "Two founders. One point of responsibility.": "Due fondatori. Una sola responsabilità.",
-  "NextAI Studio finds the right place to start and shows you, so you can decide with your own eyes. We are based in Munich, work in English and serve clients in Germany and abroad.": "NextAI Studio trova il punto di partenza giusto e ve lo mostra, così potete decidere con i vostri occhi. Abbiamo sede a Monaco di Baviera, lavoriamo in inglese e seguiamo clienti in Germania e all’estero.",
+  "Protobytly AI finds the right place to start and shows you, so you can decide with your own eyes. We are based in Munich, work in English and serve clients in Germany and abroad.": "Protobytly AI trova il punto di partenza giusto e ve lo mostra, così potete decidere con i vostri occhi. Abbiamo sede a Monaco di Baviera, lavoriamo in inglese e seguiamo clienti in Germania e all’estero.",
   "The people you speak to are the people who answer for the work.": "Le persone con cui parlate sono quelle che rispondono del lavoro.",
   "Founder": "Membro fondatore",
   "To be confirmed. Name, portrait and background will appear here.": "Da confermare. Nome, ritratto e percorso appariranno qui.",
@@ -795,7 +795,7 @@ const TEXTS = {
   "Who we hope to hear from": "Da chi speriamo di ricevere notizie",
   "Engineers who can take a business problem to a working example, test it honestly and explain its limits in plain English.": "Ingegneri che sanno trasformare un problema aziendale in un esempio funzionante, testarlo con onestà e spiegarne i limiti in un inglese semplice.",
   "How we engage": "Come collaboriamo",
-  "Freelance, per project, working for NextAI Studio and not for the client. Our working language is English.": "Come freelance, per progetto, lavorando per NextAI Studio e non per il cliente. La nostra lingua di lavoro è l’inglese.",
+  "Freelance, per project, working for Protobytly AI and not for the client. Our working language is English.": "Come freelance, per progetto, lavorando per Protobytly AI e non per il cliente. La nostra lingua di lavoro è l’inglese.",
   "Permanent roles": "Posizioni fisse",
   "There are none open today. We plan to hire our first permanent colleague, in Germany, as the company grows.": "Oggi non ce ne sono. Prevediamo la prima assunzione stabile, in Germania, quando l’azienda crescerà.",
   "Tell us about one thing you built and what it changed for the people using it. Please leave out anything confidential to a past client or employer.": "Raccontateci una cosa che avete costruito e che cosa ha cambiato per chi la usa. Vi preghiamo di omettere informazioni riservate di clienti o datori di lavoro precedenti.",
@@ -842,7 +842,7 @@ const TEXTS = {
   "See it working before you invest further.": "Vedetelo funzionare prima di investire oltre.",
   "Contact": "Contatti",
   "Careers": "Carriere",
-  "NextAI Studio, Munich. Images are computer-rendered. Concept preview of a planned company. The name is a working title.": "NextAI Studio, Monaco di Baviera. Le immagini sono generate al computer. Anteprima di una società in progetto. Il nome è provvisorio.",
+  "Protobytly AI, Munich. Images are computer-rendered. Concept preview of a planned company. The name is a working title.": "Protobytly AI, Monaco di Baviera. Le immagini sono generate al computer. Anteprima di una società in progetto. Il nome è provvisorio.",
   "Main": "Navigazione principale",
   "An architect’s white scale model of an arcaded building on a wooden table in window light": "Modello architettonico bianco di un edificio ad arcate su un tavolo di legno, nella luce di una finestra",
   "Stopping points": "Punti di arresto",
@@ -1251,9 +1251,9 @@ for (const l in BIOS) Object.assign(TEXTS[l], BIOS[l]);
 TEXTS.de['Portrait of Purna'] = 'Porträt von Purna';
 TEXTS.fr['Portrait of Purna'] = 'Portrait de Purna';
 TEXTS.it['Portrait of Purna'] = 'Ritratto di Purna';
-TEXTS.de["NextAI Studio, Munich. The machine picture is computer-rendered. Concept preview of a planned company. The name is a working title."] = "NextAI Studio, München. Das Bild der Maschine ist am Computer erzeugt. Konzeptvorschau eines geplanten Unternehmens. Der Name ist ein Arbeitstitel.";
-TEXTS.fr["NextAI Studio, Munich. The machine picture is computer-rendered. Concept preview of a planned company. The name is a working title."] = "NextAI Studio, Munich. L’image de la machine est réalisée par ordinateur. Aperçu du concept d’une entreprise en projet. Le nom est provisoire.";
-TEXTS.it["NextAI Studio, Munich. The machine picture is computer-rendered. Concept preview of a planned company. The name is a working title."] = "NextAI Studio, Monaco. L’immagine della macchina è realizzata al computer. Anteprima di un’azienda in progetto. Il nome è provvisorio.";
+TEXTS.de["Protobytly AI, Munich. The machine picture is computer-rendered. Concept preview of a planned company. The name is a working title."] = "Protobytly AI, München. Das Bild der Maschine ist am Computer erzeugt. Konzeptvorschau eines geplanten Unternehmens. Der Name ist ein Arbeitstitel.";
+TEXTS.fr["Protobytly AI, Munich. The machine picture is computer-rendered. Concept preview of a planned company. The name is a working title."] = "Protobytly AI, Munich. L’image de la machine est réalisée par ordinateur. Aperçu du concept d’une entreprise en projet. Le nom est provisoire.";
+TEXTS.it["Protobytly AI, Munich. The machine picture is computer-rendered. Concept preview of a planned company. The name is a working title."] = "Protobytly AI, Monaco. L’immagine della macchina è realizzata al computer. Anteprima di un’azienda in progetto. Il nome è provvisorio.";
 window.TEXTS_REF = TEXTS;
 
 // Texts for the month planner
@@ -1538,5 +1538,60 @@ for (const [l, t] of Object.entries({
   "One block is %n working days.": "Un blocco corrisponde a %n giorni di lavoro.",
   "Previous task": "Compito precedente",
   "Next task": "Compito successivo"
+ }
+})) Object.assign(TEXTS[l], t);
+
+// Texts for the new opening
+for (const [l, t] of Object.entries({
+ "de": {
+  "We find the task AI should do first, and show it working.": "Wir finden die Aufgabe, die KI zuerst übernehmen sollte, und zeigen sie im Einsatz.",
+  "For companies of about 20 to 200 people with nobody in charge of AI. You take one small step at a time, know the cost before each, and can stop after any of them.": "Für Unternehmen mit etwa 20 bis 200 Beschäftigten, in denen niemand für KI zuständig ist. Sie gehen einen kleinen Schritt nach dem anderen, kennen vorher die Kosten und können nach jedem aufhören.",
+  "See the steps": "Die Schritte ansehen",
+  "Where does a month go?": "Wohin geht ein Monat?",
+  "Example company": "Beispielunternehmen",
+  "Online shop": "Onlineshop",
+  "Wholesaler": "Großhandel",
+  "Property manager": "Hausverwaltung",
+  "Yellow is where we would look first.": "Gelb ist, wo wir zuerst hinsehen würden.",
+  "This example is invented.": "Dieses Beispiel ist erfunden.",
+  "Repair requests from tenants": "Reparaturmeldungen von Mietern",
+  "Letters and notices": "Briefe und Aushänge",
+  "Questions about service charges": "Fragen zu Nebenkosten",
+  "Disputes with tenants": "Streitfälle mit Mietern",
+  "Viewing appointments": "Besichtigungstermine"
+ },
+ "fr": {
+  "We find the task AI should do first, and show it working.": "Nous trouvons la tâche à confier d’abord à l’IA, et nous vous la montrons en action.",
+  "For companies of about 20 to 200 people with nobody in charge of AI. You take one small step at a time, know the cost before each, and can stop after any of them.": "Pour les entreprises d’environ 20 à 200 personnes où personne n’est chargé de l’IA. Vous avancez par petites étapes, connaissez le coût de chacune à l’avance et pouvez vous arrêter après n’importe laquelle.",
+  "See the steps": "Voir les étapes",
+  "Where does a month go?": "Où passe un mois ?",
+  "Example company": "Entreprise exemple",
+  "Online shop": "Boutique en ligne",
+  "Wholesaler": "Grossiste",
+  "Property manager": "Gestion immobilière",
+  "Yellow is where we would look first.": "En jaune, ce que nous regarderions en premier.",
+  "This example is invented.": "Cet exemple est inventé.",
+  "Repair requests from tenants": "Demandes de réparation",
+  "Letters and notices": "Lettres et avis",
+  "Questions about service charges": "Questions sur les charges",
+  "Disputes with tenants": "Litiges avec des locataires",
+  "Viewing appointments": "Rendez-vous de visite"
+ },
+ "it": {
+  "We find the task AI should do first, and show it working.": "Troviamo il compito da affidare per primo all’IA e ve lo mostriamo in funzione.",
+  "For companies of about 20 to 200 people with nobody in charge of AI. You take one small step at a time, know the cost before each, and can stop after any of them.": "Per aziende da circa 20 a 200 persone in cui nessuno si occupa di IA. Procedete a piccoli passi, conoscete il costo di ciascuno in anticipo e potete fermarvi dopo ognuno.",
+  "See the steps": "Vedere i passi",
+  "Where does a month go?": "Dove va un mese?",
+  "Example company": "Azienda di esempio",
+  "Online shop": "Negozio online",
+  "Wholesaler": "Grossista",
+  "Property manager": "Gestione immobiliare",
+  "Yellow is where we would look first.": "In giallo, ciò che guarderemmo per primo.",
+  "This example is invented.": "Questo esempio è inventato.",
+  "Repair requests from tenants": "Richieste di riparazione",
+  "Letters and notices": "Lettere e avvisi",
+  "Questions about service charges": "Domande sulle spese",
+  "Disputes with tenants": "Controversie con inquilini",
+  "Viewing appointments": "Appuntamenti per visite"
  }
 })) Object.assign(TEXTS[l], t);

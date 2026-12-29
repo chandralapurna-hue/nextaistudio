@@ -1,4 +1,4 @@
-# NextAI Studio
+# Protobytly AI
 
 Concept website for a planned advisory firm in Munich. No company has been founded, and nothing on the site can be booked.
 
