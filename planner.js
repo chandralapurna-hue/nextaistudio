@@ -9,7 +9,7 @@
     shop: [['Order and returns questions', 400, 4, 1], ['Product texts', 30, 24, 1], ['Supplier invoices', 60, 8, 1], ['Supplier negotiations', 5, 60, 0], ['Shift planning', 2, 120, 1]],
     wholesaler: [['Orders typed in from emails', 250, 6, 1], ['Quotes', 40, 20, 1], ['“Where is my delivery?”', 120, 4, 1], ['Delivery routes', 5, 60, 1], ['Price list updates', 1, 180, 1]]
   };
-  const COLOURS = ['#1C265C', '#2F7F9E', '#E9A46C', '#8D93B5', '#6E9B5E', '#B5532D', '#E3C04B', '#4C526C'], FIRST = '#D6127E';
+  const COLOURS = ['#174A40', '#3F8F7A', '#9CC7B8', '#C9DDD6', '#256B5B', '#7FA99C', '#DDEBE6', '#465B55'], FIRST = '#F2BE22';
   const LIMIT = COLOURS.length, SHEETS = 6;
   const hours = d => d.n * d.m * 4 / 60;
   const halves = d => Math.max(1, Math.round(hours(d) / 4));
@@ -76,7 +76,14 @@
       document.getElementById('mt-empty').hidden = tasks.length > 0;
       table.hidden = !tasks.length;
     }
-    function all() { draw(); list(); }
+    // The 3D view (blocks.js) reads the same tasks
+    function share() {
+      const first = best();
+      window.MONTH = sorted().map(d => ({ id: d.slot + d.name, name: label(d), halves: halves(d), days: days(d), short: hours(d) < 2 ? '<½' : half(halves(d)), colour: d === first ? FIRST : COLOURS[d.slot], first: d === first, leave: !!thought(d), says: t(thought(d) || (d === first ? 'Look here first.' : 'Worth a closer look.')) }));
+      if (fresh) window.MONTH.fresh = fresh.slot + fresh.name;
+      document.dispatchEvent(new Event('month'));
+    }
+    function all() { if (table) share(); draw(); list(); }
 
     if (table) {
       const form = document.getElementById('mt'), note = document.getElementById('mt-note');

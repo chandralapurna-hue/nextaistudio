@@ -11,7 +11,8 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><p class="concept" role="note"><span class="wrap">Concept preview. No company has been founded, and nothing here can be booked.</span></p><div class="wrap">
+<p class="concept" role="note"><span class="wrap">Concept preview. No company has been founded, and nothing here can be booked.</span></p>
+<header class="top"><div class="wrap glass" data-bend="70">
   <a class="mark" href="#home">NextAI Studio</a>
   <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav" aria-label="Main">
@@ -48,6 +49,12 @@
     <div><h2>What the month says</h2><p class="muted" style="margin-top:22px">A rough first sort, not advice. It asks three things: does the task happen often, does it take long, and can someone check the result?</p><button type="button" class="drop" id="mt-clear">Clear the example</button></div>
     <div><table class="says" id="mt-says"><thead><tr><th>Task</th><th>Days a month</th><th>Our first thought</th><th></th></tr></thead><tbody></tbody></table><p id="mt-empty" hidden>The planner is empty. Add a task above.</p></div>
   </div>
+
+  <div class="blocks" id="blocks" hidden><div class="wrap">
+    <div class="tell"><h2>The same month, as something you can walk around.</h2><p class="lead"><span data-unit></span> <span>Solid towers are worth a closer look. We would leave the see-through ones alone.</span></p><p class="small">Drag to turn it. Pick a tower to see what it is.</p></div>
+    <div class="scene"></div>
+    <div class="pick glass" data-bend="90" data-blur="3"><div role="status"><b data-name></b><span data-days></span><span data-says></span></div><button type="button" data-prev aria-label="Previous task">←</button><button type="button" data-next aria-label="Next task">→</button></div>
+  </div></div>
 
   <div class="ruled"><div class="wrap section duo">
     <div><h2>Purna works out how a job really runs. Nivishaa works out what AI can do about it.</h2><p class="lead">You would speak to the two of us, from the first call to the finished example.</p><a class="link" href="#about">More about us</a></div>
@@ -103,10 +110,8 @@
 
   <div class="ruled"><div class="wrap section">
     <h2 class="cardhead">Short reads before you decide</h2>
-    <div class="cards">
-      <a class="card" href="#seeing-first"><img src="img/machine.jpg" width="1900" height="1050" loading="lazy" alt="Parcels on a roller conveyor passing through a packing machine: open on one side, closed and taped on the other"><div><p class="small meta"><span class="pill">Making decisions</span> <span>Essay, 3 min read</span></p><h3>The case for seeing it first</h3><p class="muted">You would not buy a packing machine from its brochure. You would send your own parcels and watch it run. Spending on AI deserves the same test.</p></div></a>
-      <a class="card" href="#worked-example"><div class="thumb"><div class="ui mini"><p class="k">Example: customer question</p><p>My parcel arrived with the wrong size. Can I exchange it?</p><span class="tag">Reply drafted, waiting for approval</span></div></div><div><p class="small meta"><span class="pill">Customer service</span> <span>Worked example, 2 min read</span></p><h3>Where a 60-person retailer might begin</h3><p class="muted">An illustrative project from first workshop to the decision to scale.</p></div></a>
-    </div>
+    <div class="tiles three"><a class="tile " href="#seeing-first" data-topic="Making decisions"><span class="pic"><img src="img/machine.jpg" width="960" height="600" loading="lazy" alt=""><span class="time frost">Essay, 3 min read</span></span><h3>The case for seeing it first</h3><span class="tag2">Making decisions</span></a><a class="tile " href="#count-the-hours" data-topic="Making decisions"><span class="pic"><img src="img/hours.svg" width="960" height="600" loading="lazy" alt=""><span class="time frost">1 min read</span></span><h3>Count the hours first</h3><span class="tag2">Making decisions</span></a><a class="tile " href="#when-not" data-topic="Making decisions"><span class="pic"><img src="img/no.svg" width="960" height="600" loading="lazy" alt=""><span class="time frost">1 min read</span></span><h3>When we would say no to AI</h3><span class="tag2">Making decisions</span></a></div>
+    <div class="acts"><a class="link" href="#insights">All articles</a></div>
   </div></div>
 </section>
 
@@ -161,12 +166,22 @@
 
 <section id="insights" data-title="Insights">
   <div class="wrap page"><h1>Insights</h1><p class="lead">Short, plain writing for people who have to sign off on the spending.</p></div>
-  <div class="ruled"><div class="wrap section">
-    <div class="cards">
-      <a class="card" href="#seeing-first"><img src="img/machine.jpg" width="1900" height="1050" loading="lazy" alt="Parcels on a roller conveyor passing through a packing machine: open on one side, closed and taped on the other"><div><p class="small meta"><span class="pill">Making decisions</span> <span>Essay, 3 min read</span></p><h3>The case for seeing it first</h3><p class="muted">Why spending on AI should follow the same steps as buying a machine: the problem, the proposal, a trial run, and only then the order.</p></div></a>
-      <a class="card" href="#worked-example"><div class="thumb"><div class="ui mini"><p class="k">Example: customer question</p><p>My parcel arrived with the wrong size. Can I exchange it?</p><span class="tag">Reply drafted, waiting for approval</span></div></div><div><p class="small meta"><span class="pill">Customer service</span> <span>Worked example, 2 min read</span></p><h3>Where a 60-person retailer might begin</h3><p class="muted">An illustrative project from first workshop to the decision to scale.</p></div></a>
+  <div class="wrap reads">
+    <div class="bar"><h2>All articles</h2><div class="topics" role="group" aria-label="Topic"><button type="button" data-t="" aria-pressed="true">All</button><button type="button" data-t="Making decisions" aria-pressed="false">Making decisions</button><button type="button" data-t="Trying it out" aria-pressed="false">Trying it out</button><button type="button" data-t="Data" aria-pressed="false">Data</button></div></div>
+    <div class="shelf"><div class="tiles" id="tiles">
+      <a class="tile wide" href="#seeing-first" data-topic="Making decisions"><span class="pic"><img src="img/machine.jpg" width="960" height="600" loading="lazy" alt=""><span class="time frost">Essay, 3 min read</span></span><h3>The case for seeing it first</h3><span class="tag2">Making decisions</span></a>
+      <a class="tile " href="#count-the-hours" data-topic="Making decisions"><span class="pic"><img src="img/hours.svg" width="960" height="600" loading="lazy" alt=""><span class="time frost">1 min read</span></span><h3>Count the hours first</h3><span class="tag2">Making decisions</span></a>
+      <a class="tile " href="#when-not" data-topic="Making decisions"><span class="pic"><img src="img/no.svg" width="960" height="600" loading="lazy" alt=""><span class="time frost">1 min read</span></span><h3>When we would say no to AI</h3><span class="tag2">Making decisions</span></a>
+      <a class="tile wide" href="#worked-example" data-topic="Trying it out"><span class="pic"><img src="img/drafts.svg" width="960" height="600" loading="lazy" alt=""><span class="time frost">Worked example, 2 min read</span></span><h3>Where a 60-person retailer might begin</h3><span class="tag2">Trying it out</span></a>
+      <a class="tile wide" href="#data" data-topic="Data"><span class="pic"><img src="img/data.svg" width="960" height="600" loading="lazy" alt=""><span class="time frost">1 min read</span></span><h3>What to share, and what to keep back</h3><span class="tag2">Data</span></a>
+      <a class="tile " href="#one-week-test" data-topic="Trying it out"><span class="pic"><img src="img/week.svg" width="960" height="600" loading="lazy" alt=""><span class="time frost">1 min read</span></span><h3>A one-week test for a prototype</h3><span class="tag2">Trying it out</span></a>
     </div>
-  </div></div>
+    <aside class="side"><h2>Rather do than read?</h2>
+      <a href="#home"><img src="img/hours.svg" alt="" width="96" height="96"><span><b>Fill in your own month</b>See which task to look at first.</span></a>
+      <a href="#workshops"><img src="img/no.svg" alt="" width="96" height="96"><span><b>Spend half a day with us</b>A workshop for your team.</span></a>
+      <a href="#contact"><img src="img/purna.jpg" alt="" width="96" height="96"><span><b>Ask us a question</b>Thirty minutes with the two of us.</span></a>
+    </aside></div>
+  </div>
 </section>
 
 <section id="seeing-first" data-title="The case for seeing it first">
@@ -196,8 +211,40 @@
   </article></div>
 </section>
 
+<section id="count-the-hours" data-title="Count the hours first">
+  <div class="wrap page"><p class="small meta"><span class="pill">Making decisions</span> <span>1 min read</span></p><h1>Count the hours first</h1><p class="lead">One ordinary week is enough to see where the time goes.</p></div>
+  <figure class="bleed"><img src="img/hours.svg" width="960" height="600" loading="lazy" alt=""></figure>
+  <div class="wrap section"><article class="essay"><p>Most teams know they are busy. Few can say which task takes the most time. The loudest complaint is often not the biggest cost.</p><h2>One week, one list</h2><p>Pick a normal week and one department. Each time someone does a routine task, they add a mark to a shared list. No software and no stopwatch. On Friday, everyone estimates how many minutes each task takes.</p><h2>Multiply, then sort</h2><p>Sixty invoices a week at eight minutes each make eight hours, a full working day. Sort the list from longest to shortest and cross out anything whose result nobody can check. What is left at the top is worth a closer look.</p><h2>Count tasks, not people</h2><p>If the list is used to judge who is fast and who is slow, the numbers stop being honest. Say so at the start, and keep names off it. If you have a works council, involve it before you begin.</p>
+    <div class="acts"><a class="btn" href="#home">Fill in your own month</a><a class="link" href="#insights">All articles</a></div>
+  </article></div>
+</section>
+
+<section id="when-not" data-title="When we would say no to AI">
+  <div class="wrap page"><p class="small meta"><span class="pill">Making decisions</span> <span>1 min read</span></p><h1>When we would say no to AI</h1><p class="lead">Four kinds of work we would leave alone.</p></div>
+  <figure class="bleed"><img src="img/no.svg" width="960" height="600" loading="lazy" alt=""></figure>
+  <div class="wrap section"><article class="essay"><h2>The task is rare.</h2><p>If something comes up twice a year, learning a new tool takes longer than the work itself.</p><h2>Nobody can check the result.</h2><p>A confident wrong answer looks the same as a right one. If nobody in the company can tell them apart, the tool adds risk and saves nothing.</p><h2>The real problem is a decision.</h2><p>If sales and the warehouse disagree about who promises delivery dates, software will only repeat the argument faster.</p><h2>An ordinary fix is enough.</h2><p>A better form, a shared template or a setting in software you already own can save the same hours for less. Look there first.</p>
+    <div class="acts"><a class="btn" href="#contact">Book a 30-minute call</a><a class="link" href="#insights">All articles</a></div>
+  </article></div>
+</section>
+
+<section id="data" data-title="What to share, and what to keep back">
+  <div class="wrap page"><p class="small meta"><span class="pill">Data</span> <span>1 min read</span></p><h1>What to share, and what to keep back</h1><p class="lead">A first test rarely needs real customer data.</p></div>
+  <figure class="bleed"><img src="img/data.svg" width="960" height="600" loading="lazy" alt=""></figure>
+  <div class="wrap section"><article class="essay"><h2>Start with invented examples</h2><p>Write twenty customer questions that look like yours, with made-up names and order numbers. That is usually enough to see whether a tool understands the work.</p><h2>Removing names may not be enough</h2><p>An order number, a date and a town can still point to one person. If someone could work out who is meant, data protection rules still apply. Ask your data protection officer before you share a file.</p><h2>Four questions for any provider</h2><ol><li>Where is the data stored, and in which country?</li><li>Is it used to train a model?</li><li>Who can see it, including subcontractors?</li><li>When is it deleted, and how will you prove it?</li></ol><p>Get the answers in writing. This is a practical starting point, not legal advice.</p>
+    <div class="acts"><a class="btn" href="#contact">Book a 30-minute call</a><a class="link" href="#insights">All articles</a></div>
+  </article></div>
+</section>
+
+<section id="one-week-test" data-title="A one-week test for a prototype">
+  <div class="wrap page"><p class="small meta"><span class="pill">Trying it out</span> <span>1 min read</span></p><h1>A one-week test for a prototype</h1><p class="lead">Five working days, one small team and an honest count.</p></div>
+  <figure class="bleed"><img src="img/week.svg" width="960" height="600" loading="lazy" alt=""></figure>
+  <div class="wrap section"><article class="essay"><h2>Monday: agree what good means</h2><p>Write down three things the tool must get right, and one mistake it must never make.</p><h2>Tuesday to Thursday: work side by side</h2><p>People do the task as usual, then compare their result with the tool’s draft. They note what they would change and why.</p><h2>Friday: count</h2><p>How many drafts could be used as they were? How many needed a small correction? How many were wrong? Then ask the team one question: would you want it back on Monday?</p><p>That last answer matters as much as the numbers. A tool that scores well and annoys everyone will not be used.</p>
+    <div class="acts"><a class="btn" href="#worked-example">See a worked example</a><a class="link" href="#insights">All articles</a></div>
+  </article></div>
+</section>
+
 <section id="worked-example" data-title="Worked example">
-  <div class="wrap page"><p class="small meta"><span class="pill">Customer service</span> <span>Worked example, 2 min read</span> <span>Illustrative example. This company is invented.</span></p><h1>Where a 60-person retailer might begin</h1><p class="lead">The sequence and the decisions, set out as they would appear to the managing director.</p></div>
+  <div class="wrap page"><p class="small meta"><span class="pill">Trying it out</span> <span>Worked example, 2 min read</span> <span>Illustrative example. This company is invented.</span></p><h1>Where a 60-person retailer might begin</h1><p class="lead">The sequence and the decisions, set out as they would appear to the managing director.</p></div>
   <div class="ruled"><div class="wrap section split top0">
     <div><h2>Context</h2></div><div><p>An online retailer with 60 employees would like to know whether AI could help, and has nobody in charge of it. In a half-day workshop, the team learns what AI can do and lists the tasks that slow them down.</p><p class="muted">Workshop: half a day</p></div>
     <div><h2>What happens</h2></div><div><p>A two-week review shows that order and returns questions are the best place to start. The managing director approves the proposed solution before any work on it begins.</p><p class="muted">Review: two weeks</p><p>A specialist then builds a prototype that drafts replies to sample customer questions. No real customer data is used. The founders present it, and the support team tries it.</p><p class="muted">Prototype: three to four weeks</p></div>
@@ -278,7 +325,7 @@
 </section>
 
 <section id="contact" data-title="Contact">
-  <div class="wrap page"><h1>Thirty minutes, with a founder.</h1><p class="lead">Tell us what is slowing the company down. You do not need a brief, a budget or a technical question.</p></div>
+  <div class="wrap page"><h1>Thirty minutes with the two of us.</h1><p class="lead">Tell us what is slowing the company down. You do not need a brief, a budget or a technical question.</p></div>
   <div class="ruled"><div class="wrap section split top0">
     <div><h2>What to expect</h2><ul class="plain" style="margin-top:28px"><li>You describe the business and the problem</li><li>We say whether we think AI could help</li><li>If it could, we suggest the smallest sensible first step</li></ul><p class="small" style="margin-top:24px">Please leave out confidential information and customer data at this stage.</p></div>
     <div><form id="cf">
@@ -310,9 +357,9 @@
 
 <footer class="foot"><div class="wrap">
   <div class="cols">
-    <div><p class="endline">See it working before you invest further.</p><a href="#contact" style="font-weight:500;color:var(--accent)">Book a 30-minute call</a></div>
-    <nav aria-label="Pages"><a href="#services">Services</a><a href="#workshops">Workshops</a><a href="#insights">Insights</a><a href="#about">About</a></nav>
-    <nav aria-label="Company"><a href="#contact">Contact</a><a href="#careers">Careers</a><a href="#legal-notice">Legal notice</a><a href="#privacy">Privacy</a></nav>
+    <nav class="big" aria-label="Pages"><a href="#services">Services</a><a href="#workshops">Workshops</a><a href="#insights">Insights</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Company"><a href="#careers">Careers</a><a href="#legal-notice">Legal notice</a><a href="#privacy">Privacy</a></nav>
+    <a class="talk" href="#contact"><span class="faces"><img src="img/purna.jpg" width="400" height="397" loading="lazy" alt=""><img src="img/nivishaa.jpg" width="368" height="491" loading="lazy" alt=""></span><b>Speak to a founder</b><span>See it working before you invest further.</span></a>
   </div>
   <p class="small base" style="max-width:none">NextAI Studio, Munich. The machine picture is computer-rendered. Concept preview of a planned company. The name is a working title.</p>
 </div></footer>
@@ -320,5 +367,8 @@
 <script src="i18n.js"></script>
 <script src="site.js"></script>
 <script src="planner.js"></script>
+<script src="blocks.js"></script>
+<script src="glass.js"></script>
+<script src="insights.js"></script>
 </body>
 </html>

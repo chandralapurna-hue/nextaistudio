@@ -12,7 +12,7 @@ const CONTACT_EMAIL = '';
   const say = (el, s) => { said.set(el, s); el.textContent = tr(s); };
 
   // Pages: one section is shown at a time, chosen by the address hash.
-  const parent = { 'seeing-first': 'insights', 'worked-example': 'insights', careers: 'about' };
+  const parent = { 'seeing-first': 'insights', 'worked-example': 'insights', 'count-the-hours': 'insights', 'when-not': 'insights', data: 'insights', 'one-week-test': 'insights', careers: 'about' };
   function closeMenu() { $('#nav').classList.remove('open'); $('#menu').setAttribute('aria-expanded', 'false'); }
   function setTitle() { document.title = view.id === 'home' ? 'NextAI Studio' : tr(view.dataset.title) + ' | NextAI Studio'; }
   function route(first) {
