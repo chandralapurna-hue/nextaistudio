@@ -51,6 +51,16 @@ const CONTACT_EMAIL = '';
   // Links within a page, which must not change the page shown
   document.querySelectorAll('[data-jump]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); $(a.getAttribute('href')).scrollIntoView(); }));
 
+  // "Talk about this task" starts the message on the contact page, unless the visitor has already written one
+  let started = '';
+  $('[data-take]').addEventListener('click', () => {
+    const d = window.FIRST_TASK, box = $('#cf-msg'); if (!d || (box.value && box.value !== started)) return;
+    box.value = started = tr(d.own ? 'We would like to talk about this task: %t. It takes us about %d a month.' : 'We would like to talk about a task like this one: %t.').replace('%t', d.name).replace('%d', d.days);
+  });
+
+  // Links to the planner open it and bring it into view
+  document.querySelectorAll('[data-own]').forEach(a => a.addEventListener('click', () => addEventListener('hashchange', () => { $('.own').open = true; $('.own').scrollIntoView({ block: 'start' }); $('#mt-name').focus({ preventScroll: true }); }, { once: true })));
+
   // Prototype preview: approving changes the status, and only on this page
   document.querySelectorAll('[data-approve]').forEach(b => b.addEventListener('click', () => {
     const done = b.closest('.reply').classList.toggle('done');

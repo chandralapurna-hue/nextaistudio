@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="description" content="Protobytly AI finds where AI would earn its place in your company, then builds a working prototype so you can judge it before investing further. Munich.">
-<link rel="preload" href="fonts/overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/text.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -24,17 +24,32 @@
 <main id="main" tabindex="-1" style="outline:0">
 
 <section id="home">
-  <div class="start">
-    <div class="panel">
+  <div class="open"><div class="wrap">
+    <div class="say">
       <h1>We find the task AI should do first, and show it working.</h1>
       <p class="lead">For companies of about 20 to 200 people with nobody in charge of AI. You take one small step at a time, know the cost before each, and can stop after any of them.</p>
       <div class="acts"><a class="btn" href="#contact">Book a 30-minute call</a><a class="link" href="#services">See the steps</a></div>
+      <p class="easy">You do not need a brief, a budget or a technical question.</p>
     </div>
-    <div class="desk"><div class="pickone"><h2>Where does a month go?</h2><div class="topics" role="group" aria-label="Example company"><button type="button" data-example="shop" aria-pressed="true">Online shop</button><button type="button" data-example="wholesaler" aria-pressed="false">Wholesaler</button><button type="button" data-example="property" aria-pressed="false">Property manager</button></div></div><div class="plan" data-plan="shop" data-table="mt-says" role="img" aria-label="Month planner. The same figures are in the table below."></div>
-      <p class="key"><b data-total></b> <span>Yellow is where we would look first.</span> <span data-about>This example is invented.</span> <span>A month is counted as four weeks, a day as eight hours.</span> <span data-unit></span></p></div>
+    <div class="view3" data-scene="field"><div class="note3 glass" data-bend="60" data-blur="3"><b>Twenty tasks. One to start with.</b><span>Each block stands for a task in a company.</span></div></div>
+  </div></div>
+
+  <div class="wrap section now">
+    <h2>Others have started. Hardly any are getting the most from it.</h2>
+    <div class="facts">
+      <div><b>57%</b><p>of German companies with 20 or more employees use AI. That is almost three times as many as two years ago.</p></div>
+      <div><b>3%</b><p>of those companies say they exploit its potential fairly strongly. None say they do so fully.</p></div>
+      <div class="so"><h3>So the advantage is still open.</h3><p>It goes to the companies that pick the right task first, not to those that buy the most tools.</p></div>
+    </div>
+    <p class="small">Source: <a href="https://www.bitkom.org/Presse/Presseinformation/Erstmals-nutzt-Mehrheit-Unternehmen-KI">Bitkom, September 2026</a>. Survey of 603 companies. The conclusion is ours.</p>
   </div>
-  <div class="enter"><div class="wrap">
-    <h2>Fill in your own month</h2>
+
+  <div class="stone"><div class="wrap section where">
+    <div class="ask"><h2>Where does a month go?</h2><p class="lead">Choose a company like yours. The warm colour marks the task we would look at first.</p><div class="topics" role="group" aria-label="Example company"><button type="button" data-example="shop" aria-pressed="true">Online shop</button><button type="button" data-example="wholesaler" aria-pressed="false">Wholesaler</button><button type="button" data-example="property" aria-pressed="false">Property manager</button></div>
+      <div class="cost" data-cost><b data-year></b><p data-task></p><a class="btn" href="#contact" data-take>Talk about this task</a></div>
+      <p class="key"><b data-total></b> <span data-about>This example is invented.</span> <span>A month is counted as four weeks, a day as eight hours.</span> <span data-unit></span></p></div>
+    <div><div class="plan" data-plan="shop" data-table="mt-says" role="img" aria-label="Month planner. The same figures are in the table below."></div>
+    <details class="own"><summary>Fill in your own month</summary>
     <form id="mt">
       <label for="mt-name">A task in your company<input id="mt-name" name="task" maxlength="40" required autocomplete="off"></label>
       <label for="mt-n">Times a week<input id="mt-n" name="n" type="number" min="1" max="20000" value="50" required></label>
@@ -43,47 +58,42 @@
       <button class="btn">Add to the month</button>
     </form>
     <p class="small"><span>Nothing you type leaves this page.</span><span id="mt-note" class="note" role="status"></span></p>
+  
+    <h3>What the month says</h3><p class="muted">A rough first sort, not advice. It asks three things: does the task happen often, does it take long, and can someone check the result?</p>
+    <table class="says" id="mt-says"><thead><tr><th>Task</th><th>Days a month</th><th>Our first thought</th><th></th></tr></thead><tbody></tbody></table><p id="mt-empty" hidden>The planner is empty. Add a task above.</p><button type="button" class="drop" id="mt-clear">Clear the example</button>
+    </details></div>
   </div></div>
 
-  <div class="wrap section split top0">
-    <div><h2>What the month says</h2><p class="muted" style="margin-top:22px">A rough first sort, not advice. It asks three things: does the task happen often, does it take long, and can someone check the result?</p><button type="button" class="drop" id="mt-clear">Clear the example</button></div>
-    <div><table class="says" id="mt-says"><thead><tr><th>Task</th><th>Days a month</th><th>Our first thought</th><th></th></tr></thead><tbody></tbody></table><p id="mt-empty" hidden>The planner is empty. Add a task above.</p></div>
-  </div>
-
-  <div class="blocks" id="blocks" hidden><div class="wrap">
-    <div class="tell"><h2>The same month, as something you can walk around.</h2><p class="lead"><span data-unit></span> <span>Solid towers are worth a closer look. We would leave the see-through ones alone.</span></p><p class="small">Drag to turn it. Pick a tower to see what it is.</p></div>
-    <div class="scene"></div>
-    <div class="pick glass" data-bend="90" data-blur="3"><div role="status"><b data-name></b><span data-days></span><span data-says></span></div><button type="button" data-prev aria-label="Previous task">←</button><button type="button" data-next aria-label="Next task">→</button></div>
-  </div></div>
-
-  <div class="ruled"><div class="wrap section duo">
-    <div><h2>Purna works out how a job really runs. Nivishaa works out what AI can do about it.</h2><p class="lead">You would speak to the two of us, from the first call to the finished example.</p><a class="link" href="#about">More about us</a></div>
-    <figure><img src="img/purna.jpg" width="400" height="397" loading="lazy" alt="Portrait of Purna"><figcaption><b>Purna</b><span>Technical business consultant</span></figcaption></figure>
-    <figure><img src="img/nivishaa.jpg" width="368" height="491" loading="lazy" alt="Portrait of Nivishaa Gandhi"><figcaption><b>Nivishaa Gandhi</b><span>AI engineer and consultant</span></figcaption></figure>
-  </div></div>
-
-  <div class="stone"><div class="wrap section">
-    <div class="split" style="margin-bottom:clamp(36px,4vw,60px)"><h2>Four stops. You can get off at any of them.</h2><p class="lead">Each of the first three steps ends with something you can use, and you decide afterwards whether to go on. You always know the cost before you start.</p></div>
-    <ol class="line">
+  <div class="wrap section">
+    <div class="head"><h2>Four small steps. Stop after any of them.</h2></div>
+    <ol class="steps">
       <li><h3>Executive Workshop</h3><p>A half day with your leadership or a department. What AI can do in your field, and which tasks are slowing your people down.</p><p class="t">Half a day</p></li>
       <li><h3>AI Review</h3><p>We examine the company’s problems and report where AI could help, which idea to try first and what it would cost.</p><p class="t">Two weeks</p></li>
       <li><h3>Working Prototype</h3><p>One approved idea, built for your business and presented to you. Your team tries it before any larger sum is committed.</p><p class="t">Three to four weeks</p></li>
       <li><h3>Monthly Care</h3><p>Once your team uses the solution every day, we keep it running, check its results and train new colleagues.</p><p class="t">Monthly</p></li>
     </ol>
+  </div>
+
+  <div class="ruled"><div class="wrap section met">
+    <div><h2>Purna works out how a job really runs. Nivishaa works out what AI can do about it.</h2><p class="lead">You would speak to the two of us, from the first call to the finished example.</p><a class="link" href="#about">More about us</a></div>
+    <div class="pair">
+      <figure><img loading="lazy" src="img/purna.jpg" width="400" height="397" alt="Portrait of Purna"><figcaption><b>Purna</b><span>Technical business consultant</span></figcaption></figure>
+      <figure><img loading="lazy" src="img/nivishaa.jpg" width="368" height="491" alt="Portrait of Nivishaa Gandhi"><figcaption><b>Nivishaa Gandhi</b><span>AI engineer and consultant</span></figcaption></figure>
+    </div>
   </div></div>
 
-  <div class="wrap section">
-    <div class="split"><h2>This is the kind of thing waiting at the third stop.</h2><p class="lead">Nothing is sent until a person approves it. Try it.</p></div>
-    <figure><div class="stage" style="margin-top:36px">
+  <div class="stone"><div class="wrap section">
+    <div class="head"><h2>What a prototype can look like</h2><p class="lead">Nothing is sent until a person approves it. Try it.</p></div>
+    <figure><div class="stage">
       <div class="ui queue" aria-hidden="true"><p class="k">Open questions</p><p class="on">Wrong size, exchange possible?</p><p>Where is my order?</p><p>Can I change the address?</p><p>When will I get my refund?</p><p>Do you deliver on Saturdays?</p></div>
       <div class="ui reply"><p class="k">Customer question</p><p>My parcel arrived with the wrong size. Can I exchange it?</p>
         <div class="draft"><p class="k">Drafted reply</p><p>Yes, you can. Your order is within the 30-day return period, and a return label is attached. We will send you size M as soon as your parcel reaches us.</p></div>
         <ul class="checks"><li>Order found</li><li>Return period checked</li><li>Size M in stock</li></ul>
         <div class="row"><span class="tag" role="status">Waiting for approval</span><button type="button" class="btn" data-approve>Approve</button></div></div>
     </div><figcaption>Illustration with invented data. No such product exists yet.</figcaption></figure>
-  </div>
+  </div></div>
 
-  <div class="accent"><div class="wrap section split top0">
+  <div class="promise"><div class="wrap section split top0">
     <div><h2>What you can rely on.</h2></div>
     <div class="terms">
       <div><h3>Nothing is built without your approval.</h3><p class="muted">We propose a solution in full. Work on the prototype begins only once you have agreed to it.</p></div>
@@ -93,19 +103,10 @@
     </div>
   </div></div>
 
-  <div class="wrap section">
-    <h2 style="margin-bottom:36px">When we would tell you not to</h2>
-    <div class="nos">
-      <div><h3>The task is rare.</h3><p>Nobody would notice the improvement.</p></div>
-      <div><h3>Nobody can check the result.</h3><p>Then nobody should rely on it.</p></div>
-      <div><h3>The real problem is a decision.</h3><p>If two departments disagree about who does what, software will not settle it.</p></div>
-    </div>
-  </div>
-
-  <div class="ruled"><div class="wrap section split top0">
-    <h2>Most companies have started. Few are seeing the full benefit yet.</h2>
-    <div class="hund"><div id="hundred" role="img" aria-label="One hundred squares: 57 filled, two of them highlighted"></div>
-      <p><b>Of 100 German companies with 20 or more employees, about 57 use AI.</b> <b>About two say they exploit its potential fairly strongly.</b></p><p class="small" style="margin-top:28px">Source: <a href="https://www.bitkom.org/Presse/Presseinformation/Erstmals-nutzt-Mehrheit-Unternehmen-KI">Bitkom, September 2026</a>. Survey of 603 companies.</p></div>
+  <div class="final"><div class="wrap section">
+    <div><h2>The days go every month, whether you decide or not.</h2><p class="lead">Give us thirty minutes. This is what happens in them.</p></div>
+    <div><ol><li>You describe the business and the problem</li><li>We say whether we think AI could help</li><li>If it could, we suggest the smallest sensible first step</li></ol>
+    <div class="acts"><a class="btn" href="#contact">Book a 30-minute call</a></div><p class="small">If AI is not the answer, we will tell you.</p></div>
   </div></div>
 
   <div class="ruled"><div class="wrap section">
@@ -116,7 +117,7 @@
 </section>
 
 <section id="services" data-title="Services">
-  <div class="wrap page"><h1>Clear scope. Fixed fee. A decision at the end.</h1><p class="lead">Every engagement answers one question and leaves you with something to act on, whether or not you continue with us.</p></div>
+  <div class="wrap page"><div class="mini" data-scene="steps"></div><h1>Clear scope. Fixed fee. A decision at the end.</h1><p class="lead">Every engagement answers one question and leaves you with something to act on, whether or not you continue with us.</p></div>
   <div class="wrap">
     <div class="offers" style="margin-top:0">
       <article><h3>Executive Workshop<br><span class="muted">What could this do for us?</span></h3>
@@ -177,7 +178,7 @@
       <a class="tile " href="#one-week-test" data-topic="Trying it out"><span class="pic"><img src="img/week.svg" width="960" height="600" loading="lazy" alt=""><span class="time frost">1 min read</span></span><h3>A one-week test for a prototype</h3><span class="tag2">Trying it out</span></a>
     </div>
     <aside class="side"><h2>Rather do than read?</h2>
-      <a href="#home"><img src="img/hours.svg" alt="" width="96" height="96"><span><b>Fill in your own month</b>See which task to look at first.</span></a>
+      <a href="#home" data-own><img src="img/hours.svg" alt="" width="96" height="96"><span><b>Fill in your own month</b>See which task to look at first.</span></a>
       <a href="#workshops"><img src="img/no.svg" alt="" width="96" height="96"><span><b>Spend half a day with us</b>A workshop for your team.</span></a>
       <a href="#contact"><img src="img/purna.jpg" alt="" width="96" height="96"><span><b>Ask us a question</b>Thirty minutes with the two of us.</span></a>
     </aside></div>
@@ -215,7 +216,7 @@
   <div class="wrap page"><p class="small meta"><span class="pill">Making decisions</span> <span>1 min read</span></p><h1>Count the hours first</h1><p class="lead">One ordinary week is enough to see where the time goes.</p></div>
   <figure class="bleed"><img src="img/hours.svg" width="960" height="600" loading="lazy" alt=""></figure>
   <div class="wrap section"><article class="essay"><p>Most teams know they are busy. Few can say which task takes the most time. The loudest complaint is often not the biggest cost.</p><h2>One week, one list</h2><p>Pick a normal week and one department. Each time someone does a routine task, they add a mark to a shared list. No software and no stopwatch. On Friday, everyone estimates how many minutes each task takes.</p><h2>Multiply, then sort</h2><p>Sixty invoices a week at eight minutes each make eight hours, a full working day. Sort the list from longest to shortest and cross out anything whose result nobody can check. What is left at the top is worth a closer look.</p><h2>Count tasks, not people</h2><p>If the list is used to judge who is fast and who is slow, the numbers stop being honest. Say so at the start, and keep names off it. If you have a works council, involve it before you begin.</p>
-    <div class="acts"><a class="btn" href="#home">Fill in your own month</a><a class="link" href="#insights">All articles</a></div>
+    <div class="acts"><a class="btn" href="#home" data-own>Fill in your own month</a><a class="link" href="#insights">All articles</a></div>
   </article></div>
 </section>
 
@@ -263,12 +264,12 @@
 </section>
 
 <section id="about" data-title="About">
-  <div class="wrap page"><h1>Two founders. One point of responsibility.</h1><p class="lead">Protobytly AI finds the right place to start and shows you, so you can decide with your own eyes. We are based in Munich, work in English and serve clients in Germany and abroad.</p></div>
+  <div class="wrap page"><div class="mini" data-scene="pair"></div><h1>Two founders. One point of responsibility.</h1><p class="lead">Protobytly AI finds the right place to start and shows you, so you can decide with your own eyes. We are based in Munich, work in English and serve clients in Germany and abroad.</p></div>
   <div class="wrap section">
     <h2 style="max-width:20ch">Purna works out how a job really runs. Nivishaa works out what AI can do about it.</h2>
     <div class="bios">
-      <div><div class="face pic"><img src="img/nivishaa.jpg" width="368" height="491" alt="Portrait of Nivishaa Gandhi"></div><h3>Nivishaa Gandhi</h3><p>Founder</p><p>AI engineer and consultant. At BMW Group she built an assistant that answers questions from a team’s own documents, and a BMW team took it into use. At the Technical University of Munich she worked on a prototype that judges where a drone can land safely.</p><a class="link" href="https://nivishaagandhi.github.io/">Nivishaa’s website</a></div>
-      <div><div class="face pic"><img src="img/purna.jpg" width="400" height="397" alt="Portrait of Purna"></div><h3>Purna</h3><p>Founder</p><p>Technical business consultant. At Momentum42 in Munich she set up product and workflow software for about ten enterprise clients, from the first requirements to go-live and support. Before that she worked with data and machine learning at the University of Jena and at GESIS in Cologne.</p><a class="link" href="https://chandralapurna-hue.github.io/professionalportfolio/">Purna’s website</a></div>
+      <div><div class="face pic"><img src="img/purna.jpg" width="400" height="397" alt="Portrait of Purna"></div><h3>Nivishaa Gandhi</h3><p>Founder</p><p>AI engineer and consultant. At BMW Group she built an assistant that answers questions from a team’s own documents, and a BMW team took it into use. At the Technical University of Munich she worked on a prototype that judges where a drone can land safely.</p><a class="link" href="https://nivishaagandhi.github.io/">Nivishaa’s website</a></div>
+      <div><div class="face pic"><img src="img/nivishaa.jpg" width="368" height="491" alt="Portrait of Nivishaa Gandhi"></div><h3>Purna</h3><p>Founder</p><p>Technical business consultant. At Momentum42 in Munich she set up product and workflow software for about ten enterprise clients, from the first requirements to go-live and support. Before that she worked with data and machine learning at the University of Jena and at GESIS in Cologne.</p><a class="link" href="https://chandralapurna-hue.github.io/professionalportfolio/">Purna’s website</a></div>
     </div>
     <p class="muted" style="margin-top:36px">Both studied at the University of Bonn: Nivishaa robotics and mobile sensing, Purna geoinformation.</p>
   </div>
@@ -359,7 +360,7 @@
   <div class="cols">
     <nav class="big" aria-label="Pages"><a href="#services">Services</a><a href="#workshops">Workshops</a><a href="#insights">Insights</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
     <nav aria-label="Company"><a href="#careers">Careers</a><a href="#legal-notice">Legal notice</a><a href="#privacy">Privacy</a></nav>
-    <a class="talk" href="#contact"><span class="faces"><img src="img/purna.jpg" width="400" height="397" loading="lazy" alt=""><img src="img/nivishaa.jpg" width="368" height="491" loading="lazy" alt=""></span><b>Speak to a founder</b><span>See it working before you invest further.</span></a>
+    <div class="talk"><b>Speak to a founder</b><span>See it working before you invest further.</span><a class="btn" href="#contact">Book a 30-minute call</a></div>
   </div>
   <p class="small base" style="max-width:none">Protobytly AI, Munich. The machine picture is computer-rendered. Concept preview of a planned company. The name is a working title.</p>
 </div></footer>
@@ -367,8 +368,9 @@
 <script src="i18n.js"></script>
 <script src="site.js"></script>
 <script src="planner.js"></script>
-<script src="blocks.js"></script>
+<script src="scene.js"></script>
 <script src="glass.js"></script>
 <script src="insights.js"></script>
+
 </body>
 </html>

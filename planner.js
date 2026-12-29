@@ -10,7 +10,7 @@
     wholesaler: [['Orders typed in from emails', 250, 6, 1], ['Quotes', 40, 20, 1], ['“Where is my delivery?”', 120, 4, 1], ['Delivery routes', 5, 60, 1], ['Price list updates', 1, 180, 1]],
     property: [['Repair requests from tenants', 150, 6, 1], ['Letters and notices', 60, 10, 1], ['Questions about service charges', 50, 8, 1], ['Disputes with tenants', 5, 60, 0], ['Viewing appointments', 40, 6, 1]]
   };
-  const COLOURS = ['#174A40', '#3F8F7A', '#9CC7B8', '#C9DDD6', '#256B5B', '#7FA99C', '#DDEBE6', '#465B55'], FIRST = '#F2BE22';
+  const COLOURS = [1, 2, 3, 4, 5, 6, 7, 8].map(n => `var(--c${n})`), FIRST = 'var(--hot)';
   const LIMIT = COLOURS.length, SHEETS = 6;
   const hours = d => d.n * d.m * 4 / 60;
   const halves = d => Math.max(1, Math.round(hours(d) / 4));
@@ -22,7 +22,7 @@
 
   function build(box) {
     const tasks = EXAMPLES[box.dataset.plan].map(([name, n, m, c], slot) => ({ name, n, m, c, slot, sample: true }));
-    const scope = box.closest('.start, .work'), table = box.dataset.table && document.getElementById(box.dataset.table);
+    const scope = box.closest('.where, .work'), table = box.dataset.table && document.getElementById(box.dataset.table);
     let pristine = true, fresh = null;
     const sorted = () => [...tasks].sort((a, b) => hours(b) - hours(a));
     const best = () => sorted().find(d => !thought(d));
@@ -59,6 +59,12 @@
       const show = Math.round(total / 4), put = (a, s) => { const e = scope.querySelector(`[data-${a}]`); if (e) e.textContent = s; };
       put('total', tasks.length ? t('Together: %d.').replace('%d', `${half(show)} ${word(show)}`) : '');
       put('unit', unit > 1 ? t('One square is %n working days.').replace('%n', unit) : '');
+      // What the first task costs in a year: twelve such months, rounded so it does not look more exact than it is
+      const year = first ? hours(first) * 12 / 8 : 0, round = year >= 20 ? Math.round(year / 10) * 10 : Math.max(1, Math.round(year));
+      put('year', t(round === 1 ? 'About 1 working day a year' : 'About %d working days a year').replace('%d', round));
+      put('task', first ? t('go into one task: %t.').replace('%t', label(first)) : '');
+      const cost = scope.querySelector('[data-cost]'); if (cost) cost.hidden = !first;
+      if (table) window.FIRST_TASK = first && { name: label(first), days: days(first), own: !first.sample };
       const about = scope.querySelector('[data-about]'); if (about) about.hidden = !tasks.some(d => d.sample);
       const claim = scope.querySelector('[data-claim]'); if (claim) claim.hidden = !pristine;
     }
@@ -117,6 +123,4 @@
   }
   document.querySelectorAll('[data-plan]').forEach(build);
 
-  const dots = document.getElementById('hundred');
-  for (let i = 0; i < 100; i++) dots.append(Object.assign(document.createElement('i'), { className: i < 2 ? 'full' : i < 57 ? 'use' : '' }));
 }
