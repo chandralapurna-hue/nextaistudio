@@ -589,3 +589,14 @@ h3,.terms h3,.tile h3,.offers h3{font-size:var(--low)!important;font-weight:600;
  html[lang=en] .say h1{font-size:clamp(2.35rem,4.5vw,5rem)!important}
 }
 @media(min-width:1001px) and (min-aspect-ratio:1/1){.open,.open .wrap{min-height:calc(100svh - 41px)}}
+
+/* Questions, and the founders beside the contact form */
+.asks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px var(--gap);align-items:start}.asks>div{grid-column:span 2;border-top:2px solid var(--ink)}
+.asks details{border-bottom:1px solid var(--rule)}.asks summary{display:flex;justify-content:space-between;gap:20px;align-items:center;min-height:64px;padding:16px 0;font-size:1.25rem;font-weight:600;line-height:1.35;cursor:pointer;list-style:none}.asks summary::-webkit-details-marker{display:none}
+.asks summary::after{content:"+";font-size:1.6rem;font-weight:400;line-height:1;color:var(--go)}.asks [open] summary::after{content:"\2212"}.asks details p{margin:0;padding:0 48px 24px 0;max-width:62ch}
+.pair.with{gap:var(--gap);padding:0;margin-bottom:40px;max-width:460px}.with img{aspect-ratio:1;object-position:50% 14%}.with figcaption{color:var(--slate)}.with figcaption b{color:var(--ink)}
+@media(max-width:900px){.asks{grid-template-columns:minmax(0,1fr)}.asks>div{grid-column:auto}.asks details p{padding-right:0}.pair.with{max-width:320px;margin-bottom:28px}}
+
+/* One local figure for each language, and past work under the portraits */
+.local{display:none;margin-top:14px;padding-top:14px;border-top:1px solid var(--rule)}html[lang=en] .local[data-in=en],html[lang=fr] .local[data-in=fr],html[lang=it] .local[data-in=it]{display:block}
+.met figcaption p{margin:8px 0 0;max-width:38ch;color:var(--ink);font-size:1rem;line-height:1.5}

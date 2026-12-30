@@ -10,7 +10,7 @@ A static site with no build step: open `index.html` in a browser, or serve the f
 - `scene.js`: the 3D glass blocks on the homepage, Services and About. It loads `vendor/three.js` only when one of those pages is open.
 - `glass.js`: bends the background behind glass elements in Chromium browsers. Other browsers get the blur in `styles.css`.
 - `insights.js`: topic filters on the Insights page
-- `site.js`: page switching, language switch and forms. Set `CONTACT_EMAIL` at the top to make the forms open an email.
+- `site.js`: page switching, language switch and forms. A first visit uses the browser language if the site has it. Set `CONTACT_EMAIL` at the top to make the forms open an email.
 - `styles.css`, `fonts/`, `img/`
 
 The page asks search engines not to list it (`noindex` in `index.html`). Remove that line when the site should be found.

@@ -93,6 +93,8 @@ const CONTACT_EMAIL = '';
     try { localStorage.setItem('lang', b.lang); } catch { /* storage may be blocked; the switch still works */ }
   });
   let stored;
-  try { stored = localStorage.getItem('lang'); } catch { /* start in English */ }
-  speak(Object.hasOwn(TEXTS, stored ?? '') ? stored : 'en');
+  try { stored = localStorage.getItem('lang'); } catch { /* use the browser language */ }
+  // First visit: the first browser language the site has. After that, the visitor's own choice.
+  const first = (navigator.languages ?? []).map(l => l.slice(0, 2)).find(l => l === 'en' || Object.hasOwn(TEXTS, l));
+  speak(stored === 'en' || Object.hasOwn(TEXTS, stored ?? '') ? stored : first ?? 'en');
 }
