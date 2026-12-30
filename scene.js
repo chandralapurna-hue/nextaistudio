@@ -1,4 +1,5 @@
 // Glass blocks. Home: twenty tasks, one of them lit. Services: four steps. About: two founders.
+// Workshops: a team around one table. Careers: something being built, block by block.
 // three.js is fetched only when a page with a scene is open. One canvas moves between the pages.
 {
   const hosts = [...document.querySelectorAll('[data-scene]')], calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -21,6 +22,8 @@
   const LAYOUTS = {
     field: () => Array.from({ length: 20 }, (_, i) => { const x = i % 5, z = i / 5 | 0, lit = i === 12; return { x: (x - 2) * 1.14, z: (z - 1.5) * 1.14, y: lit ? .95 : [0, .14, .05, .22, .1, .28, .02][(i * 3) % 7], h: .62, kind: lit ? 'lit' : 'glass' }; }),
     steps: () => [0, 1, 2, 3].map(i => ({ x: (i - 1.5) * 1.3, z: 0, y: 0, h: .5 + i * .55, kind: i === 2 ? 'lit' : 'glass' })),
+    table: () => [...Array.from({ length: 8 }, (_, i) => { const a = i / 8 * Math.PI * 2; return { x: Math.cos(a) * 2.15, z: Math.sin(a) * 2.15, y: 0, h: [.9, 1.15, .8, 1.05][i % 4], kind: 'glass' }; }), { x: 0, z: 0, y: .3, h: .62, kind: 'lit' }],
+    tower: () => [...[[-1.06, 0], [0, 0], [1.06, 0], [-.53, 1.06], [.53, 1.06]].map(([x, z]) => ({ x, z: z - .4, y: 0, h: .8, kind: 'glass' })), { x: -.53, z: -.1, y: .84, h: .8, kind: 'glass' }, { x: .53, z: -.1, y: .84, h: .8, kind: 'glass' }, { x: 0, z: -.1, y: 1.85, h: .8, kind: 'lit' }],
     pair: () => [{ x: -.62, z: .25, y: 0, h: 1.9, kind: 'lit' }, { x: .62, z: -.25, y: 0, h: 1.9, kind: 'lit' }]
   };
 
@@ -30,7 +33,7 @@
     const scene = new T.Scene(), camera = new T.PerspectiveCamera(24, 1, .1, 100), turn = new T.Group();
     const room = new T.PMREMGenerator(gl).fromScene(new T.RoomEnvironment(), .03).texture; scene.environment = room; scene.environmentIntensity = .9;
     const sun = new T.DirectionalLight('#fff', 1.5); sun.position.set(-5, 9, 6);
-    const lamp = new T.PointLight('#fff', 14, 7);
+    const lamp = new T.PointLight('#fff', 5, 7);
     // The floor is a soft pool of light that fades into the page colour
     const pool = Object.assign(document.createElement('canvas'), { width: 256, height: 256 }), tex = new T.CanvasTexture(pool); tex.colorSpace = T.SRGBColorSpace;
     const floor = new T.Mesh(new T.PlaneGeometry(15, 15), new T.MeshBasicMaterial({ map: tex })); floor.rotation.x = -Math.PI / 2; floor.position.y = -.03;
@@ -43,16 +46,16 @@
       p.vertexShader = p.vertexShader.replace('void main() {', 'varying vec3 vFace;\nvoid main() { vFace = normal;');
       p.fragmentShader = p.fragmentShader.replace('void main() {', 'varying vec3 vFace;\nvoid main() {').replace('#include <dithering_fragment>', `#include <dithering_fragment>
         vec3 f = abs(normalize(vFace)); float edge = smoothstep(.02, .24, 1. - max(f.x, max(f.y, f.z)));
-        gl_FragColor.rgb = mix(gl_FragColor.rgb, vec3(1.), edge * .5); gl_FragColor.a = mix(${m === glass ? '.13' : '.12'}, ${m === glass ? '.62' : '.34'}, edge);`);
+        gl_FragColor.rgb = mix(gl_FragColor.rgb, vec3(1.), edge * .72); gl_FragColor.a = mix(${m === glass ? '.30' : '.24'}, ${m === glass ? '.80' : '.46'}, edge);`);
     };
     const lit = new T.MeshPhysicalMaterial({ roughness: .3, clearcoat: 1, clearcoatRoughness: .12, emissiveIntensity: .1, envMap: room, envMapIntensity: .42 });
     let host, blocks = [], began = 0, seen = true, queued = false, aim = { x: 0, y: 0 }, at = { x: 0, y: 0 }, over = null, high = 1;
 
     function paint() {
-      const deep = css('--deep'); scene.background = new T.Color(deep);
-      const g = pool.getContext('2d'), r = g.createRadialGradient(128, 128, 0, 128, 128, 126); r.addColorStop(0, css('--glow')); r.addColorStop(1, deep);
+      const deep = css('--sky'); scene.background = new T.Color(deep);
+      const g = pool.getContext('2d'), r = g.createRadialGradient(128, 128, 0, 128, 128, 126); r.addColorStop(0, css('--pool')); r.addColorStop(1, deep);
       g.fillStyle = deep; g.fillRect(0, 0, 256, 256); g.fillStyle = r; g.fillRect(0, 0, 256, 256); tex.needsUpdate = true;
-      glass.color.set('#fff'); inner.color.set(css('--c3')); lit.color.set(css('--hot')); lit.emissive.set(css('--hot')); lamp.color.set(css('--hot'));
+      glass.color.set(css('--pane')); inner.color.set(css('--pane')); lit.color.set(css('--hot')); lit.emissive.set(css('--hot')); lamp.color.set(css('--hot'));
       ask();
     }
     function build() {
@@ -71,7 +74,7 @@
       gl.setSize(w, h, false); camera.aspect = w / h;
       const reach = Math.max(...blocks.map(b => Math.hypot(b.x, b.z))) + .75, half = Math.tan(camera.fov * Math.PI / 360);
       floor.scale.setScalar(reach * 3.3 / 15);
-      const away = Math.max(reach / (half * camera.aspect), (reach * .62 + high * .5) / half) * 1.04;
+      const away = Math.max(reach / (half * camera.aspect), (reach * .62 + high * .5) / half) * (host.dataset.scene === 'pair' ? 1.42 : 1.08);
       camera.position.set(0, away * .56 + high / 2, away * .83); camera.lookAt(0, high * .42, 0); camera.updateProjectionMatrix(); ask();
     }
     function ask() { if (!queued && seen) { queued = true; requestAnimationFrame(frame); } }

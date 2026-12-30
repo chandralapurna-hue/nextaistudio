@@ -600,3 +600,45 @@ h3,.terms h3,.tile h3,.offers h3{font-size:var(--low)!important;font-weight:600;
 /* One local figure for each language, and past work under the portraits */
 .local{display:none;margin-top:14px;padding-top:14px;border-top:1px solid var(--rule)}html[lang=en] .local[data-in=en],html[lang=fr] .local[data-in=fr],html[lang=it] .local[data-in=it]{display:block}
 .met figcaption p{margin:8px 0 0;max-width:38ch;color:var(--ink);font-size:1rem;line-height:1.5}
+
+/* ---- Light openings: dark text on pale blue. The invitation and the footer stay blue. ---- */
+:root{--sky:#E4ECFE;--pool:#A9C1FB;--pane:#3A6EEA}
+.concept{background:var(--sky);color:var(--slate);border:0}
+.open{background:var(--sky);color:var(--ink)}.page{border-image:conic-gradient(var(--sky) 0 0) fill 0/0/0 100vw;color:var(--ink)}
+.open .lead,.page .lead,.page .small,.page .small.muted,.easy{color:var(--slate)}.open .link,.page .link{color:var(--ink)}.page .pill{color:var(--go)}
+.open .btn:hover,.page .btn:hover{background:var(--hot2);border-color:var(--hot2)}
+.page .btn.quiet{background:none;border-color:var(--ink)}.page .btn.quiet:hover{background:#fff;border-color:var(--ink)}
+.top :focus-visible,.page :focus-visible{outline-color:var(--go)}
+.top .glass{background:rgba(255,255,255,.8);color:var(--ink)}.top a,.menu,.lang button[aria-pressed=true]{color:var(--ink)}.lang button{color:var(--slate)}.top a:hover,.lang button:hover{color:var(--go)}
+.top .wrap.glass{box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgba(255,255,255,.7),0 10px 30px color-mix(in srgb,var(--ink0) 12%,transparent)}
+.view3 .note3{background:rgba(255,255,255,.62);color:var(--ink);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgba(255,255,255,.7),0 14px 34px color-mix(in srgb,var(--ink0) 14%,transparent)}.note3 span{color:var(--slate)}
+@media(max-width:900px){.top nav{background:#fff;box-shadow:0 18px 40px color-mix(in srgb,var(--ink0) 18%,transparent)}.top nav a{border-bottom-color:var(--rule)}.top nav .call{color:var(--ink0)!important}}
+@media(prefers-reduced-transparency:reduce){.glass{background:#fff!important}}
+.final .link{color:#fff}
+/* One page to pass on */
+.sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px var(--gap);align-items:start}.sum h2{font-size:1.5rem;line-height:1.25;text-wrap:balance}.sum ol,.sum ul{list-style:none;margin:18px 0 0;padding:0;border-top:2px solid var(--ink)}.sum li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--rule);max-width:none}.sum li span{color:var(--slate);text-align:right}
+@media(max-width:900px){.sum{grid-template-columns:minmax(0,1fr)}}
+/* Phones: one calendar, with every task listed below it */
+@media(max-width:600px){.where .sheets{grid-template-columns:minmax(0,1fr)}.where .month:nth-child(n+2){display:none}}
+@media print{@page{margin:16mm}.top,.foot,.skip,.acts{display:none!important}.page{border-image:none;padding:0 0 8mm}.page h1{font-size:24pt!important}.section{padding-block:4mm!important}.sum{grid-template-columns:repeat(3,minmax(0,1fr));gap:8mm}.sum h2{font-size:13pt}.sum li,.lead{font-size:10pt!important}.concept{background:none}}
+@media print{.page,.section,.concept .wrap{padding-inline:0!important;margin-inline:0!important;max-width:none!important}#summary .page::before{content:"Protobytly AI";display:block;font-weight:600;font-size:13pt;margin-bottom:5mm;position:static;width:auto;transform:none;background:none}.concept{margin-bottom:6mm}}
+
+/* Inner pages: main pages open with a full window, reading pages have no coloured band at all */
+.page:not(.full){border-image:none;padding-bottom:0}.page:not(.full)+*{padding-top:clamp(32px,3.6vw,56px)!important}.page:not(.full)+.ruled{padding-top:0!important}
+.top .wrap.glass{box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink0) 7%,transparent),0 10px 30px color-mix(in srgb,var(--ink0) 11%,transparent)}
+main:has(>section:not([hidden])>.page:not(.full)){background:#fff}
+@media(min-width:1001px){
+ .page.full{display:flex;flex-direction:column;justify-content:center;padding-block:calc(88px + 24px) 64px}
+ .page.full>:not(.mini,.panel2){max-width:min(48%,680px)}.page.full.call2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:var(--gap) clamp(40px,6vw,110px);align-items:center;align-content:center}.page.full.call2>div{max-width:none}
+ .mini{top:72px;width:50%;right:0}
+}
+@media(min-width:1001px) and (min-aspect-ratio:1/1){.page.full{min-height:calc(100svh - 41px)}}
+.panel2{background:#fff;border-radius:18px;padding:clamp(20px,2.4vw,36px);box-shadow:0 18px 50px color-mix(in srgb,var(--ink0) 10%,transparent)}.panel2 form{border:0;padding:0;margin:0}.panel2 form::before,.panel2 form::after{content:none}.panel2 .btn{border-color:var(--hot)}
+.call2 .pair.with{margin:32px 0 0;max-width:340px}.panel2 textarea{min-height:96px}
+@media(max-width:1000px){.call2 .panel2{margin-top:32px}}
+/* The one-page summary is a single sheet, so nothing is cut in two */
+.sheet{background:var(--sky);padding-bottom:clamp(40px,5vw,72px)}.sheet .page:not(.full)+*{padding-top:clamp(28px,3vw,44px)!important}.sheet .sum{padding-bottom:0}.sheet .sum li,.sheet .sum ol,.sheet .sum ul{border-color:var(--mist)}
+.page.full.call2>div{grid-column:auto}.sheet .page+.sum{background:none}
+html[lang=en] #services h1{max-width:12.5ch}
+main:has(>section:not([hidden])>.page:not(.full)):not(:has(>.sheet:not([hidden]))){background:#fff}body:has(main>section:not([hidden],.sheet)>.page:not(.full)) .concept{background:#fff}
+@media print{.sheet{background:none}}

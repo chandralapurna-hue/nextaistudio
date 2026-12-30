@@ -12,7 +12,7 @@ const CONTACT_EMAIL = '';
   const say = (el, s) => { said.set(el, s); el.textContent = tr(s); };
 
   // Pages: one section is shown at a time, chosen by the address hash.
-  const parent = { 'seeing-first': 'insights', 'worked-example': 'insights', 'count-the-hours': 'insights', 'when-not': 'insights', data: 'insights', 'one-week-test': 'insights', careers: 'about' };
+  const parent = { 'seeing-first': 'insights', 'worked-example': 'insights', 'count-the-hours': 'insights', 'when-not': 'insights', data: 'insights', 'one-week-test': 'insights', careers: 'about', summary: 'services' };
   function closeMenu() { $('#nav').classList.remove('open'); $('#menu').setAttribute('aria-expanded', 'false'); }
   function setTitle() { document.title = view.id === 'home' ? 'Protobytly AI' : tr(view.dataset.title) + ' | Protobytly AI'; }
   function route(first) {
@@ -56,6 +56,13 @@ const CONTACT_EMAIL = '';
   $('[data-take]').addEventListener('click', () => {
     const d = window.FIRST_TASK, box = $('#cf-msg'); if (!d || (box.value && box.value !== started)) return;
     box.value = started = tr(d.own ? 'We would like to talk about this task: %t. It takes us about %d a month.' : 'We would like to talk about a task like this one: %t.').replace('%t', d.name).replace('%d', d.days);
+  });
+
+  // One-page summary: print it, or open an email with its text. The visitor chooses who gets it.
+  $('[data-print]').addEventListener('click', () => print());
+  $('[data-mail]').addEventListener('click', () => {
+    const page = $('#summary'), lines = [...page.querySelectorAll('.sum>div')].map(d => d.querySelector('h2').textContent + '\n' + [...d.querySelectorAll('li')].map(l => '- ' + [...l.children].map(c => c.textContent).join(', ') + (l.children.length ? '' : l.textContent)).join('\n'));
+    location.href = `mailto:?subject=${encodeURIComponent('Protobytly AI')}&body=${encodeURIComponent([page.querySelector('.lead').textContent, ...lines].join('\n\n'))}`;
   });
 
   // Links to the planner open it and bring it into view
