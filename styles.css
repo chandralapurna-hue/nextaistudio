@@ -579,3 +579,13 @@ h3,.terms h3,.tile h3,.offers h3{font-size:var(--low)!important;font-weight:600;
 .final .btn{background:var(--hot);border-color:var(--hot);color:var(--ink0)}.final .btn:hover{background:#fff;border-color:#fff}.final .small{color:var(--soft);margin-top:16px}.final .acts{margin-top:30px}
 @media(max-width:900px){.facts,.final .wrap{grid-template-columns:minmax(0,1fr)}}
 .cost b{text-wrap:balance}.promise .terms div{border:0;padding-block:0 40px}.promise .terms h3{margin-bottom:8px}
+
+/* The opening fills the window, whatever its height, and the blocks reach the right edge */
+.open{container-type:inline-size;overflow:clip}
+@media(min-width:1001px){
+ .open .wrap{--edge:max(var(--gutter),(100cqw - 1520px)/2 + var(--gutter))}
+ .say{display:flex;flex-direction:column;justify-content:center}
+ .view3{margin-right:calc(-1*var(--edge))}.view3 .note3{right:var(--edge)}
+ html[lang=en] .say h1{font-size:clamp(2.35rem,4.5vw,5rem)!important}
+}
+@media(min-width:1001px) and (min-aspect-ratio:1/1){.open,.open .wrap{min-height:calc(100svh - 41px)}}
